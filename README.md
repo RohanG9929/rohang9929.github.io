@@ -51,10 +51,28 @@ Three more, rarely needed:
 
 - `tools/build_thumbs.py` — 800×600 card crops into `assets/img/cards/`. The raw
   project images are up to 1.6 MB each; the cards never show them that large.
-- `tools/optimize_gifs.py` — re-encodes the oversized demo GIFs to `*-web.gif`
-  (half frame rate, shared 256-colour palette, no dithering; roughly half the
-  bytes). Originals are kept, only the `-web` versions are referenced.
 - `tools/build_og.py` — the social preview card at `assets/img/og.jpg`.
+- `tools/build_favicon.py` — `favicon.ico`, matching `favicon.svg`.
+
+## Media provenance
+
+Two kinds of image in the project folders are derived, not original:
+
+- `*-web.gif` — the demo GIFs were exported without frame-delta optimisation
+  (`augment.gif` was 7.8 MB for a 182×320 clip). These are re-encodes at half
+  frame rate with a shared 256-colour palette and no dithering, roughly half the
+  bytes at the same playback speed.
+- `poster.jpg` — a single frame lifted from the animation, chosen mid-clip so
+  the subject is actually in shot. Cards show the poster and only fetch the
+  animation on hover.
+
+The full-frame-rate originals and the script that re-encoded them were removed
+once the derived files were final. The last commit containing them is
+`8700822`; recover one with:
+
+```bash
+git show 8700822:augmented-cube/images/augment.gif > augment.gif
+```
 
 ## Local preview
 
