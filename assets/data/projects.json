@@ -1,0 +1,165 @@
+[
+  {
+    "slug": "loftr-in-tensorflow",
+    "title": "LoFTR in TensorFlow",
+    "full": "LoFTR in TensorFlow: Detector-Free Local Feature Matching with Transformers",
+    "tag": "Perception",
+    "year": "2023",
+    "org": "New York University",
+    "course": "Robot Perception (ROB-GY 6203) \u00b7 Fall 2022",
+    "blurb": "A PyTorch state-of-the-art feature matcher re-implemented in TensorFlow, with a custom training loop, custom loss, and a transformer stage for coarse-to-fine matching.",
+    "poster": "images/TF_md.png",
+    "motion": null,
+    "code": "https://github.com/RohanG9929/LoFTR-in-Tensorflow",
+    "code_label": "Code",
+    "people": [
+      [
+        "Fady Algyar",
+        "https://github.com/fsa4859"
+      ],
+      [
+        "Miles Kilcourse",
+        "https://github.com/milesk33"
+      ],
+      [
+        "Suraj Reddy",
+        "https://github.com/surajreddy258"
+      ]
+    ]
+  },
+  {
+    "slug": "image-stitching",
+    "title": "Optimized Image Stitching",
+    "full": "Optimized Image Stitching in Python",
+    "tag": "Perception",
+    "year": "2023",
+    "org": "New York University",
+    "course": null,
+    "blurb": "Feature matches drive a homography, the second frame is warped onto the first, and dynamic weighted fusion dissolves the seam line that pasting leaves behind.",
+    "poster": "images/stitching.png",
+    "motion": null,
+    "code": "https://github.com/RohanG9929/Optimized-Image-Stitching",
+    "code_label": "Code",
+    "people": []
+  },
+  {
+    "slug": "ilqr",
+    "title": "iLQR Quadrotor Control",
+    "full": "Optimal control of a drone using an iterative Linear-Quadratic Regulator",
+    "tag": "Optimal control",
+    "year": "2022",
+    "org": "New York University",
+    "course": "Reinforcement Learning &amp; Optimal Control for Robotics (ROB-GY 6323) \u00b7 Fall 2022",
+    "blurb": "LQR and iLQR controllers flying a 2D quadrotor through acrobatics \u2014 circular tracking, a vertical hold, and a full 360\u00b0 flip.",
+    "poster": "images/poster.jpg",
+    "motion": {
+      "type": "video",
+      "src": "images/flip.mp4"
+    },
+    "code": "https://github.com/RohanG9929/iLQR--iterative-Linear-Quadratic-Regulator--for-a-Quadrotor",
+    "code_label": "Code",
+    "people": []
+  },
+  {
+    "slug": "q-learning-pendulum",
+    "title": "Q-Learning Pendulum",
+    "full": "Inverting a pendulum with model-free reinforcement learning",
+    "tag": "Reinforcement learning",
+    "year": "2022",
+    "org": "New York University",
+    "course": "Reinforcement Learning &amp; Optimal Control for Robotics (ROB-GY 6323) \u00b7 Fall 2022",
+    "blurb": "Learning a swing-up policy for an inverted pendulum with no model of the system \u2014 6000 episodes from flailing to balanced.",
+    "poster": "images/poster.jpg",
+    "motion": {
+      "type": "gif",
+      "src": "images/Pendulum.gif"
+    },
+    "code": "https://github.com/RohanG9929/Inverting-a-Pendulum-with-Q-Learning",
+    "code_label": "Code",
+    "people": []
+  },
+  {
+    "slug": "vision-pose-estimation",
+    "title": "Vision-Based Pose &amp; Velocity Estimation",
+    "full": "Vision-based pose and velocity estimation of a micro-aerial vehicle",
+    "tag": "State estimation",
+    "year": "2022",
+    "org": "New York University",
+    "course": "Robot Localization and Navigation (ROB-GY 6213) \u00b7 Spring 2022",
+    "blurb": "Pose recovered by decomposing a planar homography over an April Tag grid; velocity from KLT feature tracks, cleaned up with RANSAC outlier rejection.",
+    "poster": "images/pose_data1.png",
+    "motion": null,
+    "code": null,
+    "code_label": null,
+    "people": []
+  },
+  {
+    "slug": "augmented-cube",
+    "title": "Augmented Reality in Python",
+    "full": "Augmenting a 3D cube onto a 2D image",
+    "tag": "Perception",
+    "year": "2022",
+    "org": "New York University",
+    "course": "Robot Perception (ROB-GY 6203) \u00b7 Fall 2022",
+    "blurb": "Calibrate against an Aruco grid, recover the camera pose relative to the tag, then project a 3D cube back onto the image plane in real time.",
+    "poster": "images/poster.jpg",
+    "motion": {
+      "type": "gif",
+      "src": "images/augment-web.gif"
+    },
+    "code": "https://github.com/RohanG9929/Augmented-Reality-in-Python",
+    "code_label": "Code",
+    "people": []
+  },
+  {
+    "slug": "line-following",
+    "title": "Intelligent Line Following Robot",
+    "full": "Intelligent line following robot",
+    "tag": "Robotics",
+    "year": "2022",
+    "org": "New York University",
+    "course": "Advanced Mechatronics (ROB-GY 6103) \u00b7 Spring 2022",
+    "blurb": "Line following and path planning around an obstacle course \u2014 first on infrared alone, then with vision added to see further ahead.",
+    "poster": "images/poster.jpg",
+    "motion": {
+      "type": "gif",
+      "src": "images/linefollow-web.gif"
+    },
+    "code": "https://github.com/RohanG9929/Intelligent-Line-Following-Robot",
+    "code_label": "Code",
+    "people": [
+      [
+        "Prithvi Garigapuram",
+        "https://www.linkedin.com/in/preddy-garigapuram/"
+      ],
+      [
+        "Suraj Reddy",
+        "https://github.com/surajreddy258"
+      ]
+    ]
+  },
+  {
+    "slug": "dexterous-manipulator",
+    "title": "Dexterous Manipulator",
+    "full": "Design and development of a dexterous manipulator",
+    "tag": "Mechanical design",
+    "year": "2020",
+    "org": "The University of Auckland",
+    "course": "Biomechatronics \u00b7 2020",
+    "blurb": "A compliant, under-actuated gripper that adapts to what it grasps \u2014 lightweight, rapid-prototyped, and forgiving of uncertainty.",
+    "poster": "images/dex-collage.jpg",
+    "motion": null,
+    "code": "https://github.com/RohanG9929/Design-and-Development-of-a-Dexterous-Manipulator",
+    "code_label": "Project files",
+    "people": [
+      [
+        "Furqan Mahmood",
+        null
+      ],
+      [
+        "David Park",
+        null
+      ]
+    ]
+  }
+]

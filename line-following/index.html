@@ -1,168 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Intelligent Line Following Robot"/>
-    <title>Intelligent Line Following Robot</title>
-    <!-- Bootstrap -->
-    <link href="css/bootstrap-4.4.1.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet" type="text/css">
-    <style>
-      body {
-        background: #fdfcf9 no-repeat fixed top left;
-        font-family:'Open Sans', sans-serif;
-      }
-    </style>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intelligent line following robot — Rohan Gangakhedkar</title>
+<meta name="description" content="Line-following and path-planning algorithms to navigate a robot around a track — first on infrared alone, then with vision added to distinguish friendlies from enemies.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Intelligent line following robot — Rohan Gangakhedkar">
+<meta property="og:description" content="Line-following and path-planning algorithms to navigate a robot around a track — first on infrared alone, then with vision added to distinguish friendlies from enemies.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../assets/img/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
 
-  </head>
+</head>
+<body>
 
-<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-<script>
-  MathJax = {tex: {
-      tags: 'ams'  // should be 'ams', 'none', or 'all'
-    }
-  };
-  </script>
-<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<header class="head">
+  <div class="head__in">
+    <a class="head__name" href="../">Rohan Gangakhedkar<span>.</span></a>
+    <nav class="head__nav">
+      <a href="../#work">Work</a>
+      <a href="../projects/">Projects</a>
+      <a href="../#about" class="is-hide-xs">About</a>
+      <a href="../resume/" class="is-cta">Résumé</a>
+    </nav>
+  </div>
+</header>
 
-  <!-- cover -->
-  <section>
-    <div class="jumbotron text-center mt-0">
-      <div class="container">
-        <div class="row">
-          <div class="col">
-            <h2>Intelligent Line Following Robot</h2>
-            <h4 style="color:#6e6e6e;"> Advanced Mechatronics (ROB-GY 6103) Spring 2022 </h4>
-            <hr>
-            <h6> <a href="https://rohang9929.github.io" target="_blank">Rohan Gangakhedkar</a><sup>1</sup>, 
-                 
-            <p> <sup>1</sup>New York Univeristy &nbsp;&nbsp; 
-            </p>
-            <!-- <p> <a class="btn btn-secondary btn-lg" href="" role="button">Paper</a> 
-                <a class="btn btn-secondary btn-lg" href="" role="button">Code</a> 
-                <a class="btn btn-secondary btn-lg" href="" role="button">Data</a> </p> -->
+<main>
 
-            <div class="row justify-content-center">
-              <!-- <div class="column">
-                  <p class="mb-5"><a class="btn btn-large btn-light" href="https://arxiv.org/pdf/2104.00680.pdf" role="button"  target="_blank">
-                    <i class="fa fa-file"></i> Paper</a> </p>
-              </div> -->
-              <div class="column">
-                  <p class="mb-5"><a class="btn btn-large btn-light" id="code_soon" href="https://github.com/RohanG9929/Intelligent-Line-Following-Robot" role="button" 
-                    target="_blank" disabled=1>
-                <i class="fa fa-github-alt"></i> Code </a> </p>
-              </div>
-              <!-- <div class="column">
-                  <p class="mb-5"><a class="btn btn-large btn-light" href="files/LoFTR-suppmat.pdf" role="button"  target="_blank">
-                    <i class="fa fa-file"></i> Supplementary</a> </p>
-              </div>
-              <div class="column">
-                  <p class="mb-5"><a class="btn btn-large btn-light" href="files/LoFTR_IMC21.pdf" role="button"  target="_blank">
-                    <i class="fa fa-file"></i> IMC-Report </a> </p>
-              </div> -->
-            </div>
-            
-          </div>
-        </div>
+<section class="pcover">
+  <div class="shell">
+    <a class="pcover__back" href="../projects/">← All projects</a>
+    <h1 class="display pcover__title">Intelligent line following robot</h1>
+    <p class="pcover__course">Advanced Mechatronics (ROB-GY 6103) · Spring 2022</p>
+    <p class="pcover__authors">Rohan Gangakhedkar, <a href="https://www.linkedin.com/in/preddy-garigapuram/" target="_blank" rel="noopener">Prithvi Garigapuram</a>, <a href="https://github.com/surajreddy258" target="_blank" rel="noopener">Suraj Reddy</a> &nbsp;·&nbsp; <em>New York University</em></p>
+    <div class="pcover__cta"><a class="btn btn--solid" href="https://github.com/RohanG9929/Intelligent-Line-Following-Robot" target="_blank" rel="noopener">Code</a>
+      <a class="btn" href="../projects/">All projects</a></div>
+  </div>
+</section>
+
+<div class="shell">
+  <article class="pbody">
+    <div class="tldr">
+      <span>TL;DR</span>
+      <p>Line-following and path-planning algorithms to navigate a robot around a track &mdash; first on infrared alone, then with vision added to distinguish friendlies from enemies.</p>
+    </div>
+    <figure class="fig ">
+      <div class="fig__media"><img src="images/follow-web.gif" alt="The robot following the track." loading="lazy" decoding="async"></div>
+      <figcaption>The robot following the track.</figcaption>
+    </figure>
+    <p>The robot was tasked with making its way around the arena while avoiding obstacles. With vision added, it had to do the same while also detecting friendlies and enemies placed around the arena.</p>
+    <h2>Infrared</h2>
+    <p>The robot navigates the arena using only the IR sensor array and a front-facing ultrasonic sensor. A <b>Propeller P2X8C4M64P</b> was used here &mdash; a multicore chip running the line-following algorithm alongside the peripherals: the mini LCD, the ultrasonic sensor and the LEDs.</p>
+    <figure class="fig">
+      <div class="fig__media" style="aspect-ratio:16/9">
+        <iframe src="https://www.youtube-nocookie.com/embed/A20tuHHq5s0" title="Infrared-only navigation." loading="lazy" style="width:100%;height:100%;border:0" allowfullscreen allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <figcaption>Infrared-only navigation.</figcaption>
+    </figure>
+    <h2>Infrared and vision</h2>
+    <p>With vision, the robot navigates using the IR array and ultrasonic sensor while a camera detects friendly and enemy blocks around the arena. A <b>Raspberry Pi</b> was added alongside the Propeller: the Propeller kept the line-following algorithm, and the Pi handled the camera and block detection.</p>
+    <figure class="fig">
+      <div class="fig__media" style="aspect-ratio:16/9">
+        <iframe src="https://www.youtube-nocookie.com/embed/v_PczUwwVuc" title="Navigation with vision added." loading="lazy" style="width:100%;height:100%;border:0" allowfullscreen allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <figcaption>Navigation with vision added.</figcaption>
+    </figure>
+    <nav class="pnav">
+      <a href="../augmented-cube/">← Augmented Reality in Python</a>
+      <a href="../dexterous-manipulator/">Dexterous Manipulator →</a>
+    </nav>
+  </article>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="shell foot__in">
+    <div class="foot__cta">
+      <p class="kicker kicker--muted">Get in touch</p>
+      <p class="display" style="margin-top:14px">Always happy to talk <em>optics, vision<br>and hard measurements.</em></p>
+      <div class="foot__links">
+        <a href="mailto:rohang9929@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/rohan-gangakhedkar/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/RohanG9929" target="_blank" rel="noopener">GitHub</a>
+        <a href="../resume/">Résumé</a>
       </div>
     </div>
-  </section>
-
-  <!-- abstract -->
-  <section>
-    <div class="container">
-      <div class="row">
-        <div class="col-12 text-center">
-          <h3>Abstract</h3>
-            <hr style="margin-top:0px">
-            <h6 style="color:#8899a5" class="text-center"> 
-              TL;DR: Designed line following and path planning algorithms to navigate a robot around a track. 
-            </h6>
-              <br>
-              <img class="img-fluid" src="images/follow.gif" alt="Line Following">
-              <div><b style="color:#fd5638; font-size:large" id="demo-warning"></b>
-              <br>
-          <p class="text-justify">
-            A task was set for the robot to make its way around the arena and avoiding obstacles. The using vision the robot was tasked with again making its way around the arena steering 
-          clear of obstacles while also detecting friendlies and enemies.</p>
-        </div>
-      </div>
+    <div class="foot__meta">
+      Auckland → New York → Boston<br>
+      © <span id="yr">2026</span> Rohan Gangakhedkar
     </div>
-  </section>
-  <br>
+  </div>
+</footer>
 
-
- <!-- pipeline -->
-  <section>
-    <div class="container">
-      <div class="row">
-        <div class="col-12 text-center">
-            <h3>Parts</h3>
-            <hr style="margin-top:0px">
-            <h4>Infrared</h4>
-                <p class="text-justify">
-                  Below shows the outcome of the visionless system. The Robot navigates its way around the arena using only the IR sensor array and the ultrasonic sensor at the front.
-                  In this implementation a Propeller P2X8C4M64P chip was used. The Propeller is a multicore chip and was used to control the line following algorithm, and the other peripherals such as the mini LCD, ultrasonic sensor and LED's.
-                </p>
-
-                <div class="embed-responsive embed-responsive-16by9">
-                  <iframe style="clip-path: inset(1px 1px)" width="80%" height="80%" src="https://www.youtube.com/embed/A20tuHHq5s0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
-                </div>
-              
-                <br><br>
-            <h4>Infrared + Vision</h4>
-                <p class="text-justify">
-                  Below shows the outcome system with vision. The Robot navigates its way around the arena using the IR sensor array and the ultrasonic sensor, and the camera is used to detect friendlies or enemies around the arena.
-                  In this implementation a Raspberry Pi was used alongside the Propeller P2X8C4M64P. The Propeller controlled the line following algorithm, same as the infrared only implementation, and the RPi controlled the camera and the detection of blocks along the track.
-                </p>
-
-                <div class="embed-responsive embed-responsive-16by9">
-                  <iframe style="clip-path: inset(1px 1px)" width="10%" height="10%" src="https://www.youtube.com/embed/v_PczUwwVuc" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
-                </div>
-
-                
-
-        </div>
-      </div>
-    </div>
-  </section>
-  <br>
-
-  <!-- ack -->
-  <!-- <div class="container">
-    <div class="row ">
-      <div class="col-12">
-          <h3>Acknowledgements</h3>
-          <hr style="margin-top:0px">
-          <p class="text-justify">
-            I would like to specially thank the Professor Ludovic Righetti for allowing me to showcase this project on my website.
-          </p>
-          <hr>
-      </div>
-    </div>
-  </div> -->
-
-  <!-- rec -->
-  <!-- <div class="container">
-    <div class="row ">
-      <div class="col-12">
-          <h3>Recommendations to other works by me</h3>
-          <hr style="margin-top:0px">
-          <p class="text-justify">
-            Welcome to checkout my  (<a href="http://zju3dv.github.io/neuralrecon/">NeuralRecon</a>) and human reconstruction (<a href="http://zju3dv.github.io/neuralbody">NeuralBody</a> and <a href="http://zju3dv.github.io/Mirrored-Human">Mirrored-Human</a>) in CVPR 2021.
-          </p>
-      </div>
-    </div>
-  </div> -->
-
-  <footer class="text-center" style="margin-bottom:10px; font-size: medium;">
-      <hr>
-      Thanks to <a href="https://lioryariv.github.io/" target="_blank">Lior Yariv</a> for the <a href="https://lioryariv.github.io/idr/" target="_blank">website template</a>.
-  </footer>
-
-  
+<script src="../assets/js/site.js"></script>
 </body>
 </html>

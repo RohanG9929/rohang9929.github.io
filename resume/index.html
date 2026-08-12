@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Résumé — Rohan Gangakhedkar</title>
+<meta name="description" content="Rohan Gangakhedkar — Senior R&amp;D Engineer at Eyebot. Computer vision, optical metrology and embedded systems.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../assets/img/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+  .cv{max-width:860px;margin:0 auto;padding:56px 0 20px}
+  .cv__head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;
+    border-bottom:1px solid var(--rule-mid);padding-bottom:20px;flex-wrap:wrap}
+  .cv__head h1{font-family:var(--display);font-size:44px;letter-spacing:-.02em;color:var(--ink-strong);line-height:1}
+  .cv__head p{font:500 11px/1.95 var(--mono);letter-spacing:.04em;color:var(--muted-dim);text-align:right}
+  .cv__head a{color:var(--brass)}
+
+  .cv__actions{display:flex;gap:12px;margin:26px 0 8px;flex-wrap:wrap}
+
+  .cv h2{font-family:var(--display);font-size:23px;color:var(--ink-strong);letter-spacing:-.008em;
+    margin:44px 0 4px;padding-bottom:11px;border-bottom:1px solid var(--rule-mid)}
+
+  .job{padding:20px 0;border-bottom:1px solid var(--rule)}
+  .job:last-child{border-bottom:0}
+  .job__top{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap}
+  .job__top b{font:600 16px/1.35 var(--sans);color:var(--text);letter-spacing:-.01em}
+  .job__top span{font:400 10px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted-dim);white-space:nowrap}
+  .job__sub{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:5px}
+  .job__sub em{font-style:normal;font:500 10px/1.5 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--brass)}
+  .job__sub i{font-style:italic;font-size:12.5px;color:var(--muted-dim)}
+  .job ul{list-style:none;margin-top:13px;display:grid;gap:9px}
+  .job li{position:relative;padding-left:18px;font-size:14px;line-height:1.6;color:var(--muted)}
+  .job li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border:1px solid var(--brass);border-radius:50%}
+  .job li b{color:var(--text);font-weight:600}
+
+  .skills{border-top:1px solid var(--rule)}
+  .skills div{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:13px 0;border-bottom:1px solid var(--rule)}
+  .skills dt{font:500 9.5px/1.6 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted-dim)}
+  .skills dd{font-size:14px;line-height:1.55;color:var(--text)}
+
+  @media (max-width:760px){
+    .cv{padding:34px 0 10px}
+    .cv__head h1{font-size:31px}
+    .cv__head p{text-align:left}
+    .skills div{grid-template-columns:1fr;gap:5px}
+  }
+
+  /* ---- print: black on white, one tight document ---- */
+  @media print{
+    @page{margin:14mm 14mm}
+    body::before,.head,.foot,.cv__actions,.no-print{display:none!important}
+    body{background:#fff!important;color:#111!important;font-size:10.5pt;line-height:1.4}
+    .shell{padding:0;max-width:none}
+    .cv{padding:0;max-width:none}
+    .cv__head{border-color:#111;padding-bottom:9px}
+    .cv__head h1{font-size:26pt;color:#000}
+    .cv__head p{color:#333;font-size:7.5pt;line-height:1.7}
+    .cv__head a{color:#000}
+    .cv h2{font-size:13pt;color:#000;border-color:#111;margin:15pt 0 2pt;padding-bottom:4pt;
+      page-break-after:avoid;break-after:avoid}
+    .job{padding:8pt 0;border-color:#ccc;page-break-inside:avoid;break-inside:avoid}
+    .job__top b{font-size:11pt;color:#000}
+    .job__top span,.job__sub i{color:#444;font-size:8pt}
+    .job__sub em{color:#000;font-size:8pt}
+    .job li{color:#222;font-size:9.5pt;line-height:1.38;padding-left:12pt}
+    .job li::before{border-color:#000;width:4pt;height:4pt;top:5pt}
+    .job li b{color:#000}
+    .job ul{gap:3pt;margin-top:6pt}
+    .skills,.skills div{border-color:#ccc}
+    .skills div{padding:5pt 0;grid-template-columns:120pt 1fr}
+    .skills dt{color:#444;font-size:8pt}
+    .skills dd{color:#000;font-size:9.5pt}
+  }
+</style>
+</head>
+<body>
+
+<header class="head no-print">
+  <div class="head__in">
+    <a class="head__name" href="../">Rohan Gangakhedkar<span>.</span></a>
+    <nav class="head__nav">
+      <a href="../#work">Work</a>
+      <a href="../projects/">Projects</a>
+      <a href="../#about" class="is-hide-xs">About</a>
+      <a href="../" class="is-cta">Home</a>
+    </nav>
+  </div>
+</header>
+
+<main class="shell">
+<article class="cv">
+
+  <div class="cv__head">
+    <h1>Rohan Gangakhedkar</h1>
+    <p>
+      <a href="mailto:rohang9929@gmail.com">rohang9929@gmail.com</a><br>
+      <a href="https://www.linkedin.com/in/rohan-gangakhedkar/" target="_blank" rel="noopener">linkedin.com/in/rohan-gangakhedkar</a><br>
+      <a href="https://github.com/RohanG9929" target="_blank" rel="noopener">github.com/RohanG9929</a><br>
+      Boston, Massachusetts
+    </p>
+  </div>
+
+  <div class="cv__actions no-print">
+    <button class="btn btn--solid" type="button" onclick="window.print()">Download as PDF</button>
+    <a class="btn" href="../#work">See the work</a>
+  </div>
+
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="job__top"><b>Senior R&amp;D Engineer</b><span>Nov 2025 — Present</span></div>
+    <div class="job__sub"><em>Eyebot</em><i>Boston, USA</i></div>
+    <ul>
+      <li>Designed and shipped the eyescanner's <b>pupillary distance (PD)</b> measurement system from scratch on stereo-depth cameras, building an <b>ML calibration model</b> that maps camera geometry to a pixel-to-millimetre scale; achieved <b>0.57 mm</b> mean error, a ≈3× accuracy improvement, deployed fleet-wide.</li>
+      <li>Developed the <b>facetracking algorithm</b> — real-time <b>face detection</b> and <b>3D localization</b> on <b>Luxonis OAK-D</b> stereo cameras — driving <b>closed-loop</b> linear and angular <b>motor control</b> to align the optics to a user's eyes, with an <b>open-loop feed-forward</b> stage when camera feedback is unavailable.</li>
+      <li>Built the world's fastest <b>binocular lensometer</b> from scratch, including the core <b>lens border-detection</b> and <b>progressive-lens detection</b> algorithms, extracting SPH, CYL, AXIS and PD from a user's glasses.</li>
+      <li>Developed the infrared <b>photoretinoscopy</b> eyescanner pipeline (<b>pupil detection</b>, slope extraction, real-time prescription) and a <b>diopter calibration curve</b> that cut prescription error ≈30% below the prior production system.</li>
+      <li>Created an internal <b>factory test suite</b> through which all <b>kiosk calibration and bring-up</b> is performed — now standard across manufacturing; owned the full release lifecycle.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job__top"><b>R&amp;D Engineer</b><span>Mar 2024 — Nov 2025</span></div>
+    <div class="job__sub"><em>Eyebot</em><i>Boston, USA</i></div>
+    <ul>
+      <li>Optimized lens-scanning software in <b>Python</b> for a significant <b>increase in processing speed</b>, and implemented <b>calibration routines</b> for eye- and lens-scanning hardware.</li>
+      <li>Designed and fabricated mechanical calibration <b>“eyes”</b> via rapid prototyping, and built a reusable <b>repeatability-testing framework</b> used to validate the eye- and lens-scanning fleet.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job__top"><b>R&amp;D Engineering Intern</b><span>Sep 2023 — Mar 2024</span></div>
+    <div class="job__sub"><em>Eyebot</em><i>Boston, USA</i></div>
+    <ul>
+      <li>Performed <b>data analysis</b> on eye data from clinic operations to identify and correct errors, enhancing the accuracy and reliability of Eyebot's equipment.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job__top"><b>Robotics Research Assistant</b><span>2022 — 2023</span></div>
+    <div class="job__sub"><em>New York University · AI4CE Lab</em><i>New York, USA</i></div>
+    <ul>
+      <li>Designed and integrated a <b>PCB</b> with an <b>NVIDIA Jetson</b> to unify the systems of a mobile 3D-printing robot.</li>
+      <li>Managed the design and creation of a <b>multi-DOF robotic arm</b>, enabling optimized control for 3D printing.</li>
+      <li>Built a simulation environment in <b>Gazebo</b>, <b>Python</b> and <b>ROS</b> to validate the systems of the robot.</li>
+    </ul>
+  </div>
+
+  <h2>Projects</h2>
+
+  <div class="job">
+    <div class="job__top"><b>Prescription Calibration Pipeline</b><span></span></div>
+    <div class="job__sub"><em>Eyebot</em><i></i></div>
+    <ul>
+      <li>Built a mechanical-eye calibration pipeline that generates a <b>calibration table</b> mapping the device's raw measurements to true prescription, using <b>monotonic interpolation</b>.</li>
+      <li>Diagnosed a systematic bias and developed a <b>noise-suppression smoothing</b> method; validated on a <b>175-eye</b> clinical study (<b>0.366 D</b> mean error, ≈30% better than prior production) and shipped as the live calibration.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job__top"><b>LoFTR Feature Matcher Reimplementation</b><span></span></div>
+    <div class="job__sub"><em>New York University</em><i></i></div>
+    <ul>
+      <li>Re-implemented a state-of-the-art <b>machine learning</b> based image feature matching algorithm (<b>LoFTR</b>) from <b>PyTorch</b> into <b>TensorFlow</b>.</li>
+      <li>Developed a custom training loop and custom loss function to implement gradient descent on the model.</li>
+      <li>Implemented a novel <b>transformer architecture</b> to improve the feature extraction of image pairs.</li>
+    </ul>
+  </div>
+
+  <h2>Education</h2>
+
+  <div class="job">
+    <div class="job__top"><b>Master of Science, Mechatronics and Robotics</b><span>2023</span></div>
+    <div class="job__sub"><em>New York University — GPA 3.97</em><i>New York, USA</i></div>
+  </div>
+
+  <div class="job">
+    <div class="job__top"><b>Bachelor of Mechatronics Engineering (Honours) w/ First Class Honours</b><span>2020</span></div>
+    <div class="job__sub"><em>The University of Auckland</em><i>Auckland, New Zealand</i></div>
+  </div>
+
+  <h2>Technical Skills</h2>
+
+  <dl class="skills">
+    <div><dt>Programming</dt><dd>Python</dd></div>
+    <div><dt>Computer vision &amp; ML</dt><dd>OpenCV, PyTorch, TensorFlow, object detection &amp; segmentation, stereo depth, camera calibration</dd></div>
+    <div><dt>Hardware &amp; tools</dt><dd>NVIDIA Jetson, Raspberry Pi, Luxonis OAK-D, RS485/I²C/UART, Google Cloud, Git</dd></div>
+  </dl>
+
+</article>
+</main>
+
+<footer class="foot no-print">
+  <div class="shell foot__in">
+    <div class="foot__cta">
+      <p class="kicker kicker--muted">Get in touch</p>
+      <p class="display" style="margin-top:14px">Always happy to talk <em>optics, vision<br>and hard measurements.</em></p>
+      <div class="foot__links">
+        <a href="mailto:rohang9929@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/rohan-gangakhedkar/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/RohanG9929" target="_blank" rel="noopener">GitHub</a>
+        <a href="../">Home</a>
+      </div>
+    </div>
+    <div class="foot__meta">
+      Auckland → New York → Boston<br>
+      © <span id="yr">2026</span> Rohan Gangakhedkar
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

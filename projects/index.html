@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects — Rohan Gangakhedkar</title>
+<meta name="description" content="Selected academic work in perception, controls and mechanical design — NYU and the University of Auckland, 2020–2023.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects — Rohan Gangakhedkar">
+<meta property="og:description" content="Selected academic work in perception, controls and mechanical design, 2020–2023.">
+<meta property="og:image" content="https://rohang9929.github.io/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../assets/img/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+
+<header class="head">
+  <div class="head__in">
+    <a class="head__name" href="../">Rohan Gangakhedkar<span>.</span></a>
+    <nav class="head__nav">
+      <a href="../#work">Work</a>
+      <a href="./">Projects</a>
+      <a href="../#about" class="is-hide-xs">About</a>
+      <a href="../resume/" class="is-cta">Résumé</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="sec">
+  <div class="shell">
+    <div class="sec__head">
+      <h2 class="sec__title">Projects</h2>
+      <span class="sec__num">Academic · 2020–2023</span>
+    </div>
+
+    <p class="lede" style="margin:-16px 0 44px">
+      Coursework and research from my master's at NYU and my degree in Auckland —
+      perception, optimal control, reinforcement learning and mechanical design.
+      It predates my work at Eyebot, but it is where most of this started.
+    </p>
+
+    <div class="grid">
+      <a class="pcard" href="../loftr-in-tensorflow/">
+        <div class="pcard__frame">
+          <span class="pcard__tag">Perception</span>
+          <img class="pcard__poster" src="../assets/img/cards/loftr-in-tensorflow.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+        </div>
+        <div class="pcard__body">
+          <h3 class="pcard__title">LoFTR in TensorFlow</h3>
+          <p class="pcard__meta">2023 <i>/</i> New York University</p>
+          <p class="pcard__blurb">A PyTorch state-of-the-art feature matcher re-implemented in TensorFlow, with a custom training loop, custom loss, and a transformer stage for coarse-to-fine matching.</p>
+        </div>
+      </a>
+      <a class="pcard" href="../image-stitching/">
+        <div class="pcard__frame">
+          <span class="pcard__tag">Perception</span>
+          <img class="pcard__poster" src="../assets/img/cards/image-stitching.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+        </div>
+        <div class="pcard__body">
+          <h3 class="pcard__title">Optimized Image Stitching</h3>
+          <p class="pcard__meta">2023 <i>/</i> New York University</p>
+          <p class="pcard__blurb">Feature matches drive a homography, the second frame is warped onto the first, and dynamic weighted fusion dissolves the seam line that pasting leaves behind.</p>
+        </div>
+      </a>
+      <a class="pcard has-motion" href="../ilqr/">
+        <div class="pcard__frame">
+          <span class="pcard__tag">Optimal control</span>
+          <img class="pcard__poster" src="../assets/img/cards/ilqr.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+          <video class="pcard__motion" muted loop playsinline preload="none" data-src="../ilqr/images/flip.mp4" aria-hidden="true"></video>
+          <span class="pcard__iris"></span>
+        </div>
+        <div class="pcard__body">
+          <h3 class="pcard__title">iLQR Quadrotor Control</h3>
+          <p class="pcard__meta">2022 <i>/</i> New York University</p>
+          <p class="pcard__blurb">LQR and iLQR controllers flying a 2D quadrotor through acrobatics — circular tracking, a vertical hold, and a full 360° flip.</p>
+        </div>
+      </a>
+      <a class="pcard has-motion" href="../q-learning-pendulum/">
+        <div class="pcard__frame">
+          <span class="pcard__tag">Reinforcement learning</span>
+          <img class="pcard__poster" src="../assets/img/cards/q-learning-pendulum.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+          <img class="pcard__motion" alt="" data-src="../q-learning-pendulum/images/Pendulum.gif" aria-hidden="true">
+          <span class="pcard__iris"></span>
+        </div>
+        <div class="pcard__body">
+          <h3 class="pcard__title">Q-Learning Pendulum</h3>
+          <p class="pcard__meta">2022 <i>/</i> New York University</p>
+          <p class="pcard__blurb">Learning a swing-up policy for an inverted pendulum with no model of the system — 6000 episodes from flailing to balanced.</p>
+        </div>
+      </a>
+      <a class="pcard" href="../vision-pose-estimation/">
+        <div class="pcard__frame">
+          <span class="pcard__tag">State estimation</span>
+          <img class="pcard__poster" src="../assets/img/cards/vision-pose-estimation.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+        </div>
+        <div class="pcard__body">
+          <h3 class="pcard__title">Vision-Based Pose &amp; Velocity Estimation</h3>
+          <p class="pcard__meta">2022 <i>/</i> New York University</p>
+          <p class="pcard__blurb">Pose recovered by decomposing a planar homography over an April Tag grid; velocity from KLT feature tracks, cleaned up with RANSAC outlier rejection.</p>
+        </div>
+      </a>
+      <a class="pcard has-motion" href="../augmented-cube/">
+        <div class="pcard__frame">
+          <span class="pcard__tag">Perception</span>
+          <img class="pcard__poster" src="../assets/img/cards/augmented-cube.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+          <img class="pcard__motion" alt="" data-src="../augmented-cube/images/augment-web.gif" aria-hidden="true">
+          <span class="pcard__iris"></span>
+        </div>
+        <div class="pcard__body">
+          <h3 class="pcard__title">Augmented Reality in Python</h3>
+          <p class="pcard__meta">2022 <i>/</i> New York University</p>
+          <p class="pcard__blurb">Calibrate against an Aruco grid, recover the camera pose relative to the tag, then project a 3D cube back onto the image plane in real time.</p>
+        </div>
+      </a>
+      <a class="pcard has-motion" href="../line-following/">
+        <div class="pcard__frame">
+          <span class="pcard__tag">Robotics</span>
+          <img class="pcard__poster" src="../assets/img/cards/line-following.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+          <img class="pcard__motion" alt="" data-src="../line-following/images/linefollow-web.gif" aria-hidden="true">
+          <span class="pcard__iris"></span>
+        </div>
+        <div class="pcard__body">
+          <h3 class="pcard__title">Intelligent Line Following Robot</h3>
+          <p class="pcard__meta">2022 <i>/</i> New York University</p>
+          <p class="pcard__blurb">Line following and path planning around an obstacle course — first on infrared alone, then with vision added to see further ahead.</p>
+        </div>
+      </a>
+      <a class="pcard" href="../dexterous-manipulator/">
+        <div class="pcard__frame">
+          <span class="pcard__tag">Mechanical design</span>
+          <img class="pcard__poster" src="../assets/img/cards/dexterous-manipulator.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+        </div>
+        <div class="pcard__body">
+          <h3 class="pcard__title">Dexterous Manipulator</h3>
+          <p class="pcard__meta">2020 <i>/</i> The University of Auckland</p>
+          <p class="pcard__blurb">A compliant, under-actuated gripper that adapts to what it grasps — lightweight, rapid-prototyped, and forgiving of uncertainty.</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="shell foot__in">
+    <div class="foot__cta">
+      <p class="kicker kicker--muted">Get in touch</p>
+      <p class="display" style="margin-top:14px">Always happy to talk <em>optics, vision<br>and hard measurements.</em></p>
+      <div class="foot__links">
+        <a href="mailto:rohang9929@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/rohan-gangakhedkar/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/RohanG9929" target="_blank" rel="noopener">GitHub</a>
+        <a href="../resume/">Résumé</a>
+      </div>
+    </div>
+    <div class="foot__meta">
+      Auckland → New York → Boston<br>
+      © <span id="yr">2026</span> Rohan Gangakhedkar
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

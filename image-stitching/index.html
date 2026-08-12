@@ -1,174 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A fast feature based image stitching algorithm developed in Python"/>
-    <title>Optimized Image Stitching in Python</title>
-    <!-- Bootstrap -->
-    <link href="css/bootstrap-4.4.1.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet" type="text/css">
-    <style>
-      body {
-        background: #fdfcf9 no-repeat fixed top left;
-        font-family:'Open Sans', sans-serif;
-      }
-    </style>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Optimized Image Stitching in Python — Rohan Gangakhedkar</title>
+<meta name="description" content="Feature matches between two frames give a homography. The second frame is warped onto the first, and dynamic weighted fusion dissolves the seam line that simple pasting leaves behind.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Optimized Image Stitching in Python — Rohan Gangakhedkar">
+<meta property="og:description" content="Feature matches between two frames give a homography. The second frame is warped onto the first, and dynamic weighted fusion dissolves the seam line that simple pasting leaves behind.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../assets/img/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
 
-  </head>
+</head>
+<body>
 
-  <!-- cover -->
-  <section>
-    <div class="jumbotron text-center mt-0">
-      <div class="container">
-        <div class="row">
-          <div class="col">
-            <h2>Optimized Image Stitching in Python</h2>
-            <!-- <h4 style="color:#6e6e6e;"> Robot Perception (ROB-GY 6203) Fall 2022  </h4> -->
-            <hr>
-            <h6> <a href="https://rohang9929.github.io" target="_blank">Rohan Gangakhedkar</a><sup>1</sup>, 
-                 
-            <p> <sup>1</sup>New York Univeristy &nbsp;&nbsp; 
-            </p>
-            <!-- <p> <a class="btn btn-secondary btn-lg" href="" role="button">Paper</a> 
-                <a class="btn btn-secondary btn-lg" href="" role="button">Code</a> 
-                <a class="btn btn-secondary btn-lg" href="" role="button">Data</a> </p> -->
+<header class="head">
+  <div class="head__in">
+    <a class="head__name" href="../">Rohan Gangakhedkar<span>.</span></a>
+    <nav class="head__nav">
+      <a href="../#work">Work</a>
+      <a href="../projects/">Projects</a>
+      <a href="../#about" class="is-hide-xs">About</a>
+      <a href="../resume/" class="is-cta">Résumé</a>
+    </nav>
+  </div>
+</header>
 
-            <div class="row justify-content-center">
-              <!-- <div class="column">
-                  <p class="mb-5"><a class="btn btn-large btn-light" href="https://arxiv.org/pdf/2104.00680.pdf" role="button"  target="_blank">
-                    <i class="fa fa-file"></i> Paper</a> </p>
-              </div> -->
-              <div class="column">
-                  <p class="mb-5"><a class="btn btn-large btn-light" id="code_soon" href="https://github.com/RohanG9929/Optimized-Image-Stitching" role="button" 
-                    target="_blank" disabled=1>
-                <i class="fa fa-github-alt"></i> Code </a> </p>
-              </div>
-              <!-- <div class="column">
-                  <p class="mb-5"><a class="btn btn-large btn-light" href="files/LoFTR-suppmat.pdf" role="button"  target="_blank">
-                    <i class="fa fa-file"></i> Supplementary</a> </p>
-              </div>
-              <div class="column">
-                  <p class="mb-5"><a class="btn btn-large btn-light" href="files/LoFTR_IMC21.pdf" role="button"  target="_blank">
-                    <i class="fa fa-file"></i> IMC-Report </a> </p>
-              </div> -->
-            </div>
-            
-          </div>
-        </div>
+<main>
+
+<section class="pcover">
+  <div class="shell">
+    <a class="pcover__back" href="../projects/">← All projects</a>
+    <h1 class="display pcover__title">Optimized Image Stitching in Python</h1>
+    <p class="pcover__course">New York University</p>
+    <p class="pcover__authors">Rohan Gangakhedkar &nbsp;·&nbsp; <em>New York University</em></p>
+    <div class="pcover__cta"><a class="btn btn--solid" href="https://github.com/RohanG9929/Optimized-Image-Stitching" target="_blank" rel="noopener">Code</a>
+      <a class="btn" href="../projects/">All projects</a></div>
+  </div>
+</section>
+
+<div class="shell">
+  <article class="pbody">
+    <div class="tldr">
+      <span>TL;DR</span>
+      <p>Feature matches between two frames give a homography. The second frame is warped onto the first, and dynamic weighted fusion dissolves the seam line that simple pasting leaves behind.</p>
+    </div>
+    <figure class="fig ">
+      <div class="fig--row fig--2">
+        <div class="fig__media"><img src="images/labLeft.jpg" alt="" loading="lazy" decoding="async"></div>
+        <div class="fig__media"><img src="images/labRight.jpg" alt="" loading="lazy" decoding="async"></div>
+      </div>
+      <figcaption>The two source frames, captured side by side.</figcaption>
+    </figure>
+    <figure class="fig ">
+      <div class="fig__media"><img src="images/stiched.jpg" alt="The stitched result &mdash; little to no seam line, and the alignment holds across the overlap." loading="lazy" decoding="async"></div>
+      <figcaption>The stitched result &mdash; little to no seam line, and the alignment holds across the overlap.</figcaption>
+    </figure>
+    <h2>Pipeline</h2>
+    <h3>1 &nbsp;·&nbsp; Grayscale and feature extraction</h3>
+    <p>Both images are converted to grayscale so that SIFT can extract keypoints and descriptors.</p>
+    <figure class="fig ">
+      <div class="fig--row fig--2">
+        <div class="fig__media"><img src="images/left-bw.png" alt="" loading="lazy" decoding="async"></div>
+        <div class="fig__media"><img src="images/right-bw.png" alt="" loading="lazy" decoding="async"></div>
+      </div>
+      <figcaption>Grayscale inputs to SIFT.</figcaption>
+    </figure>
+    <h3>2 &nbsp;·&nbsp; Matching</h3>
+    <p>Descriptors are matched with OpenCV&rsquo;s <b>FlannBasedMatcher</b>, then filtered with Lowe&rsquo;s ratio test to keep only confident correspondences.</p>
+    <figure class="fig ">
+      <div class="fig__media"><img src="images/matches.png" alt="Surviving matches after the ratio test." loading="lazy" decoding="async"></div>
+      <figcaption>Surviving matches after the ratio test.</figcaption>
+    </figure>
+    <h3>3 &nbsp;·&nbsp; Homography and warp</h3>
+    <p>The retained matches give a homography, which is applied to the right image to bring it into the left image&rsquo;s frame.</p>
+    <figure class="fig ">
+      <div class="fig__media"><img src="images/homo.png" alt="The right frame warped into alignment." loading="lazy" decoding="async"></div>
+      <figcaption>The right frame warped into alignment.</figcaption>
+    </figure>
+    <h3>4 &nbsp;·&nbsp; Naive addition, and its seam</h3>
+    <p>Laying the left image over the warped right image produces a sharp vertical seam at the left image&rsquo;s right-hand edge. It is subtle here, but clearly visible where the arrows point.</p>
+    <figure class="fig ">
+      <div class="fig__media"><img src="images/addition.jpeg" alt="Simple addition. The seam runs vertically through the overlap." loading="lazy" decoding="async"></div>
+      <figcaption>Simple addition. The seam runs vertically through the overlap.</figcaption>
+    </figure>
+    <h3>5 &nbsp;·&nbsp; Dynamic weighted fusion</h3>
+    <p>Weighted fusion across the overlap removes the seam, blending the two frames into each other rather than stacking them.</p>
+    <figure class="fig ">
+      <div class="fig__media"><img src="images/seam.png" alt="The seam resolved by weighted fusion." loading="lazy" decoding="async"></div>
+      <figcaption>The seam resolved by weighted fusion.</figcaption>
+    </figure>
+    <h3>6 &nbsp;·&nbsp; Corner correction</h3>
+    <p>Warping leaves ragged corners. A final warp pulls the corners back to the image edges, giving the finished panorama.</p>
+    <figure class="fig ">
+      <div class="fig__media"><img src="images/output.png" alt="Final output." loading="lazy" decoding="async"></div>
+      <figcaption>Final output.</figcaption>
+    </figure>
+    <nav class="pnav">
+      <a href="../loftr-in-tensorflow/">← LoFTR in TensorFlow</a>
+      <a href="../ilqr/">iLQR Quadrotor Control →</a>
+    </nav>
+  </article>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="shell foot__in">
+    <div class="foot__cta">
+      <p class="kicker kicker--muted">Get in touch</p>
+      <p class="display" style="margin-top:14px">Always happy to talk <em>optics, vision<br>and hard measurements.</em></p>
+      <div class="foot__links">
+        <a href="mailto:rohang9929@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/rohan-gangakhedkar/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/RohanG9929" target="_blank" rel="noopener">GitHub</a>
+        <a href="../resume/">Résumé</a>
       </div>
     </div>
-  </section>
-
-  <!-- abstract -->
-  <section>
-    <div class="container">
-      <div class="row">
-        <div class="col-12 text-center">
-          <h3>Abstract</h3>
-            <hr style="margin-top:0px">
-            <h6 style="color:#8899a5" class="text-center"> 
-              TL;DR: This image stitching algorithm utilizes feature matches between images to compute an homography matrix. 
-              Using this homography the second image is warped, and then the two images are layed on top of one another. 
-              Then, dynamic weighted fusion is used to remove the seam line caused by the pasting of the images onto one another. 
-              The result is a stitched image with little to no seam line present.
-            </h6>
-              <br>
-              <img class="img-fluid" src="images/labLeft.jpg" alt="Left Image" width="30%" height="30%">
-              <img class="img-fluid" src="images/labRight.jpg" alt="Right Image" width="30%" height="30%">
-            <div>
-              <br>
-          <p class="text-justify">
-            Above is the two original images taken side by side. And below is the stitched result. As you can see
-            there is little to no seam line present from the image and the alignment is as it should be.
-          </p>
-          <br>
-          <img class="img-fluid" src="images/stiched.jpg" alt="Right Image" width="50%" height="50%">
-
-        </div>
-      </div>
+    <div class="foot__meta">
+      Auckland → New York → Boston<br>
+      © <span id="yr">2026</span> Rohan Gangakhedkar
     </div>
-  </section>
-  <br>
+  </div>
+</footer>
 
-
-  <!-- pipeline -->
-  <section>
-    <div class="container">
-      <div class="row">
-        <div class="col-12 text-center">
-            <h3>Pipeline overview</h3>
-            <hr style="margin-top:0px">
-                <!-- <img class="img-fluid" src="images/loftr-arch.png" alt="LoFTR Architechture"> -->
-            <!-- <hr> -->
-            <p class="text-justify">
-              The pipeline of the image stitching consists of  main parts.
-
-              The first is converting the images to grayscale so that SIFT can extract matches.
-              <br>
-            </p>
-              <img  class="img-fluid" src="images/left-bw.png" alt="Left (Grayscale)" width="30%"> 
-              &nbsp;
-              <img class="img-fluid" src="images/right-bw.png" alt="Right (Grayscale)" width="30%">
-            <p class="text-justify">
-              <br><br>
-              After extracting matches OpenCV's FlannBasedMatcher is used and then Lowe's ratio test is performed
-              to ensure good matches. These matches are displayed in the iamge below<br>
-            </p>
-              <img class="img-fluid" src="images/matches.png" width="50%" alt="Matches">
-            <p class="text-justify">
-                <br><br>
-                Based on the extracted matches an homography is retrieved and this is applied to the right image to
-                warp it in line with the left image.<br>
-            </p>
-              <img class="img-fluid" src="images/homo.png" width="50%" alt="Homography">
-            <p class="text-justify">
-                <br><br>
-                The left image is then added to the warped right image. This will create a very sharp
-                vertical seam line at the right hand edge of the left image. Although in this scenario the 
-                seam line is very minimal, it is very evident in the areas pointed out by the arrows.<br>
-            </p>
-              <img class="img-fluid" src="images/addition.jpeg" width="50%" alt="Image Addition">
-            <p class="text-justify">
-                <br><br>
-                After applying the weighted fusion on the image the seam line in removed and the result is a 
-                blending of the left image and right image.<br>
-            </p>
-              <img class="img-fluid" src="images/seam.png" width="50%" alt="Seam Correction">
-            <p class="text-justify">
-                <br><br>
-                The final step is to fix the corners as a result of the image warped. Applying a simple warp of the image 
-                and moving the corners to the edges fixes this and gives the final image.<br>
-            </p>
-              <img class="img-fluid" src="images/output.png" width="50%" alt="Output">
-              <br><br>
-            </p>
-        </div>
-      </div>
-    </div>
-  </section>
-  <br>
-
-  <!-- rec -->
-  <!-- <div class="container">
-    <div class="row ">
-      <div class="col-12">
-          <h3>Recommendations to other works by me</h3>
-          <hr style="margin-top:0px">
-          <p class="text-justify">
-            Welcome to checkout my  (<a href="http://zju3dv.github.io/neuralrecon/">NeuralRecon</a>) and human reconstruction (<a href="http://zju3dv.github.io/neuralbody">NeuralBody</a> and <a href="http://zju3dv.github.io/Mirrored-Human">Mirrored-Human</a>) in CVPR 2021.
-          </p>
-      </div>
-    </div>
-  </div> -->
-
-  <footer class="text-center" style="margin-bottom:10px; font-size: medium;">
-      <hr>
-      Thanks to <a href="https://lioryariv.github.io/" target="_blank">Lior Yariv</a> for the <a href="https://lioryariv.github.io/idr/" target="_blank">website template</a>.
-  </footer>
-
-  
+<script src="../assets/js/site.js"></script>
 </body>
 </html>

@@ -1,28 +1,10 @@
-
-main_landing/images/.DS_Store
-main_landing/.DS_Store
-loftr-in-tensorflow/.DS_Store
-image-stitching/css/.DS_Store
-image-stitching/.DS_Store
-loftr-in-tensorflow/.DS_Store
-main_landing/.DS_Store
-main_landing/images/.DS_Store
+# macOS
 .DS_Store
-image-stitching/images/.DS_Store
-main_landing/.DS_Store
-loftr-in-tensorflow/.DS_Store
-loftr-in-tensorflow/.DS_Store
-image-stitching/images/.DS_Store
-image-stitching/images/.DS_Store
-image-stitching/images/.DS_Store
-loftr-in-tensorflow/.DS_Store
-image-stitching/images/.DS_Store
-image-stitching/images/.DS_Store
-loftr-in-tensorflow/.DS_Store
-image-stitching/images/.DS_Store
-loftr-in-tensorflow/.DS_Store
-image-stitching/images/.DS_Store
-image-stitching/images/.DS_Store
-loftr-in-tensorflow/.DS_Store
-loftr-in-tensorflow/images/.DS_Store
-loftr-in-tensorflow/.DS_Store
+._*
+
+# Editors
+.vscode/
+.idea/
+
+# Local tooling
+.claude/

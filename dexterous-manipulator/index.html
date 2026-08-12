@@ -1,243 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A fast feature based image stitching algorithm developed in Python"/>
-    <title>Dexterous Manipulator</title>
-    <!-- Bootstrap -->
-    <link href="css/bootstrap-4.4.1.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet" type="text/css">
-    <style>
-      body {
-        background: #fdfcf9 no-repeat fixed top left;
-        font-family:'Open Sans', sans-serif;
-      }
-    </style>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design and development of a dexterous manipulator — Rohan Gangakhedkar</title>
+<meta name="description" content="A compliant, under-actuated gripper that adapts to what it grasps. Lightweight, rapid-prototyped, and forgiving of uncertainty in object shape and position.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Design and development of a dexterous manipulator — Rohan Gangakhedkar">
+<meta property="og:description" content="A compliant, under-actuated gripper that adapts to what it grasps. Lightweight, rapid-prototyped, and forgiving of uncertainty in object shape and position.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../assets/img/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
 
-  </head>
+</head>
+<body>
 
-  <!-- cover -->
-  <section>
-    <div class="jumbotron text-center mt-0">
-      <div class="container">
-        <div class="row">
-          <div class="col">
-            <h2>Design and Development of a Dexterous Manipulator</h2>
-            <h4 style="color:#6e6e6e;"> Biomechatronics 2020  </h4>
-            <hr>
-            <h6> <a href="https://rohang9929.github.io" target="_blank">Rohan Gangakhedkar</a><sup>1*</sup>, 
-                 <a href="" target="_blank">Furqan Mahmood</a><sup>1*</sup>, 
-                 <a href="" target="_blank">David Park</a><sup>1*</sup>, 
-            <p> <sup>1</sup>The University of Auckland &nbsp;&nbsp; 
-                <br>
-                <sup>*</sup> denotes equal contribution
-            </p>
-            <!-- <p> <a class="btn btn-secondary btn-lg" href="" role="button">Paper</a> 
-                <a class="btn btn-secondary btn-lg" href="" role="button">Code</a> 
-                <a class="btn btn-secondary btn-lg" href="" role="button">Data</a> </p> -->
+<header class="head">
+  <div class="head__in">
+    <a class="head__name" href="../">Rohan Gangakhedkar<span>.</span></a>
+    <nav class="head__nav">
+      <a href="../#work">Work</a>
+      <a href="../projects/">Projects</a>
+      <a href="../#about" class="is-hide-xs">About</a>
+      <a href="../resume/" class="is-cta">Résumé</a>
+    </nav>
+  </div>
+</header>
 
-            <div class="row justify-content-center">
+<main>
 
-              <div class="column">
-                  <p class="mb-5"><a class="btn btn-large btn-light" id="code_soon" href="https://github.com/RohanG9929/Design-and-Development-of-a-Dexterous-Manipulator" role="button" 
-                    target="_blank" disabled=1>
-                <i class="fa fa-github-alt"></i> Project Files </a> </p>
-              </div>
+<section class="pcover">
+  <div class="shell">
+    <a class="pcover__back" href="../projects/">← All projects</a>
+    <h1 class="display pcover__title">Design and development of a dexterous manipulator</h1>
+    <p class="pcover__course">Biomechatronics · 2020</p>
+    <p class="pcover__authors">Rohan Gangakhedkar, Furqan Mahmood, David Park &nbsp;·&nbsp; <em>The University of Auckland</em></p>
+    <div class="pcover__cta"><a class="btn btn--solid" href="https://github.com/RohanG9929/Design-and-Development-of-a-Dexterous-Manipulator" target="_blank" rel="noopener">Project files</a>
+      <a class="btn" href="../projects/">All projects</a></div>
+  </div>
+</section>
 
-            </div>
-            
-          </div>
-        </div>
+<div class="shell">
+  <article class="pbody">
+    <div class="tldr">
+      <span>TL;DR</span>
+      <p>A compliant, under-actuated gripper that adapts to what it grasps. Lightweight, rapid-prototyped, and forgiving of uncertainty in object shape and position.</p>
+    </div>
+    <figure class="fig">
+      <div class="fig__media" style="aspect-ratio:16/9">
+        <iframe src="https://www.youtube-nocookie.com/embed/8YgNTh4wjoE" title="The final gripper design demonstrating its grasping range." loading="lazy" style="width:100%;height:100%;border:0" allowfullscreen allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+      <figcaption>The final gripper design demonstrating its grasping range.</figcaption>
+    </figure>
+    <h2>Development</h2>
+    <p>Development of the gripper consisted of four main parts.</p>
+    <h3>Gripper design</h3>
+    <figure class="fig fig--plate">
+      <div class="fig__media"><img src="images/full_gripper.png" alt="The full gripper assembly." loading="lazy" decoding="async"></div>
+      <figcaption>The full gripper assembly.</figcaption>
+    </figure>
+    <p>The gripper has three joints per finger, each finger consisting of three sections that pivot around those joints to grip the object. The fingertip is slightly smaller than the other joints, and the fingernail is small but protrudes enough to pick up low-profile objects. The complete design consists of two grippers, a base, and room for the motor and tendon routing. Moulding compound is poured into the mould areas atop each finger, allowing the gripper to grasp with compliance.</p>
+    <h3>Motor selection and tendon routing</h3>
+    <p>An <b>XM430</b> motor was selected, chosen for its enclosure design and minimal mass. The enclosure comes with holes pre-threaded on the sides, so the motor attaches to the gripper base by screwing straight through the base into the motor. That keeps the design simple and light, with no extra mounting material or housings.</p>
+    <figure class="fig fig--plate">
+      <div class="fig__media"><img src="images/motor.png" alt="Motor mounted directly to the base." loading="lazy" decoding="async"></div>
+      <figcaption>Motor mounted directly to the base.</figcaption>
+    </figure>
+    <p>A rope tendon was chosen. Nylon would also work, but stretches when the motor applies larger torques; rope provided strength and manoeuvrability. To attach the tendons to the motor, a pulley was designed that mounts to the motor with the tendons routed through holes at its edge.</p>
+    <figure class="fig fig--plate">
+      <div class="fig--row fig--2">
+        <div class="fig__media"><img src="images/pulley1.png" alt="" loading="lazy" decoding="async"></div>
+        <div class="fig__media"><img src="images/pulley2.png" alt="" loading="lazy" decoding="async"></div>
+      </div>
+      <figcaption>Initial pulley design (left) and the revision (right).</figcaption>
+    </figure>
+    <p>The initial design broke constantly under larger loads and transmitted force poorly, so a second was developed. The revision uses a smaller wrap diameter with a filleted edge, which strengthened it considerably. The small holes fix the pulley to the motor; the large one takes the tendon knot.</p>
+    <h3>Passive extension</h3>
+    <p>The tendons and motor provide active flexion, but a passive extension mechanism is also needed. Passive extension aids grasping, prevents out-of-plane motion of the finger, and reduces the number of actuators required.</p>
+    <p>Many grippers use springs between sections for this. Aiming for a lightweight design, we used elastic bands between the gripper sections instead &mdash; versatile and robust, since bands can be added for stiffer extension or removed for a more elastic one, all while staying light.</p>
+    <figure class="fig ">
+      <div class="fig__media"><img src="images/passive_ext.png" alt="Elastic bands providing passive extension between sections." loading="lazy" decoding="async"></div>
+      <figcaption>Elastic bands providing passive extension between sections.</figcaption>
+    </figure>
+    <h3>Gripper pads</h3>
+    <p>After printing, Vitaflex-20 was poured into the mould areas, giving the gripper a soft gripping surface &mdash; the red section in the image &mdash; and making the design semi-compliant. A <b>Hybrid Deposition Manufacturing</b> approach was used, so once moulding was complete the sacrificial sections of the print could simply be removed and discarded.</p>
+    <figure class="fig ">
+      <div class="fig__media"><img src="images/build.png" alt="The moulded gripper, mid-build." loading="lazy" decoding="async"></div>
+      <figcaption>The moulded gripper, mid-build.</figcaption>
+    </figure>
+    <h3>Experimental findings</h3>
+    <p>The fingers turned out too large. Gripping big objects such as a 1.5&nbsp;L bottle, the fingers could not wrap far enough around; the size also hindered force transmission badly and made pinch grips with the fingertips nearly impossible.</p>
+    <p>The middle section of each finger was therefore removed, leaving a two-joint design. This greatly improved both force transmission and geometric grasping.</p>
+    <figure class="fig ">
+      <div class="fig__media"><img src="images/update.png" alt="The revised two-joint gripper." loading="lazy" decoding="async"></div>
+      <figcaption>The revised two-joint gripper.</figcaption>
+    </figure>
+    <h2>Acknowledgements</h2>
+    <p>I would like to specially thank my Biomechatronics 2020 professor, Minas Liarokapis, without whom this project could not have been completed. I would also like to thank Yale University, whose work and previous designs in dexterous grippers were of great use.</p>
+    <nav class="pnav">
+      <a href="../line-following/">← Intelligent Line Following Robot</a>
+      <a href="../loftr-in-tensorflow/">LoFTR in TensorFlow →</a>
+    </nav>
+  </article>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="shell foot__in">
+    <div class="foot__cta">
+      <p class="kicker kicker--muted">Get in touch</p>
+      <p class="display" style="margin-top:14px">Always happy to talk <em>optics, vision<br>and hard measurements.</em></p>
+      <div class="foot__links">
+        <a href="mailto:rohang9929@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/rohan-gangakhedkar/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/RohanG9929" target="_blank" rel="noopener">GitHub</a>
+        <a href="../resume/">Résumé</a>
       </div>
     </div>
-  </section>
-
-  <!-- abstract -->
-  <section>
-    <div class="container">
-      <div class="row">
-        <div class="col-12 text-center">
-          <h3>Abstract</h3>
-            <hr style="margin-top:0px">
-            <h6 style="color:#8899a5" class="text-center"> 
-              TL;DR: The device created demonstrates the adaptive behavior of compliant, under-actuated grippers and 
-              their superior grasping capabilities under uncertainties. The device is very light-weight 
-              and was fabricated using rapid prototyping equipment and hybrid manufacturing techniques.
-            </h6>
-              <br>
-              <iframe width="672" height="378" src="https://www.youtube.com/embed/8YgNTh4wjoE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-              <!-- <iframe width="100%" height="100%" src="https://www.youtube.com/embed/8YgNTh4wjoE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe> -->
-            <div>
-            <br>
-          <p class="text-center">
-            Above is a video demonstrating the capability of the final gripper design.
-          </p>
-
-        </div>
-      </div>
+    <div class="foot__meta">
+      Auckland → New York → Boston<br>
+      © <span id="yr">2026</span> Rohan Gangakhedkar
     </div>
-  </section>
-  <br><br>
+  </div>
+</footer>
 
-
-  <!-- pipeline -->
-  <section>
-    <div class="container">
-      <div class="row">
-        <div class="col-12 text-center">
-            <h3>Pipeline overview</h3>
-            <hr style="margin-top:0px">
-                <!-- <img class="img-fluid" src="images/loftr-arch.png" alt="LoFTR Architechture"> -->
-            <!-- <hr> -->
-            <p class="text-justify">
-              The pipeline of the development of the gripper consisted of four main parts.
-              <br>
-            </p>
-            <h4 align="left" >Gripper Design</h4>
-              <img  class="img-fluid" src="images/full_gripper.png" alt="Full Gripper Design in Solidworks" width="30%"> 
-              <br>
-              <p class="text-justify">
-              The first was the gripper design. It was decided that the gripper would have 3 joints per finger, 
-              each finger consisting of 3 gripper sections. These sections pivot around joints and are used to grip the objects.
-
-              The tip of the finger is slightly smaller than the other joints and the fingernail is small but sticks out enough for gripping of <small> </small> objects.
-              The fully built design consists of two grippers, a base and room for the motor and the tendons to be routed. The molding compound will be poured into the mold areas atop each finger, allowing the gripper to grip objects with compliance.
-              </p>
-              
-              <br>
-
-            <h4 align="left" >Motor Selection and Tendon Routing</h4>
-            <p class="text-justify">
-              The next step was motor selection and tendon routing. The motor selection was simple process
-              An XM430 motor was selected for this project. The XM was chosen due to the design of the motor enclosure and its minimal mass. 
-              The enclosure comes with holes pre-threaded on the sides of the motor.
-              This means the motor can be easily attached to the main base of the gripper, 
-              simply by screwing through the base and the motor. This not only adds simplicity 
-              to the design, but ensures the design remains lightweight from the small motor mass 
-              and that extra mounting material and housings are not needed.
-
-            </p>
-            <img class="img-fluid" src="images/motor.png" width="30%" alt="Motor">
-            <p class="text-justify"><br>
-             
-              <br>
-              
-              The tendon chosen was a rope tendon. A Nylon tendon would also work; however, this would stretch when the motor applied larger torques. 
-              The rope provided strength and maneuverability. For the tendons to attach to the motors a pulley system was designed. This pully attaches to the motor, 
-              and the tendons are routed onto it through the holes on the edges of the pulley.
-              <br>
-            </p>
-            <img class="img-fluid" src="images/pulley1.png" width="30%" alt="Pulley1">
-            <img class="img-fluid" src="images/pulley2.png" width="30%" alt="Pulley2">
-
-            <p class="text-justify"><br>
-             
-              Above are the two pulley designs that were used in the design. The initial design is on the left.
-              
-              The initial design (shown on the left) was constantly breaking under larger loads and was not able to 
-              transmit force very well. So, a new design needed to be developed. 
-
-              To combat the design flaws, another pulley was designed (shown on the right). This time the pulley has a 
-              smaller diameter for the tendon to wrap around but a filleted edge was added to the design. This strengthened
-              the pulley tremendously. 
-
-              The smaller holes shown on the new design are to fix the pulley to the motor, and the larger hole is to
-              tie the tendon through.
-            </p>
-              
-
-              <br>
-            <h4 align="left" >Passive Extension</h4>
-            <p class="text-justify">
-              Each gripper needs to have a mechanism for passive extension. The tendons and motor provide
-              active extension; however, a method of passive extension must be present. The passive
-              extension aids with gripping of the objects, prevents out of plane motion of the finger and 
-              reduces the number of actuators needed in the system. 
-              
-              <br><br>
-              Many grippers use springs between sections as the passive extension. However, in aiming for lightweight design this option is often not the best.
-              For this design we chose to use elastic bands between the gripper sections. This is a versatile and robust solution as more bands can be added for a 
-              stiffer passive extension or bands can be removed for a more elastic passive extension. All while remaining lightweight.<br>
-            </p>
-              <img class="img-fluid" src="images/passive_ext.png" width="30%" alt="Passive Extension">
-
-              <br> <br> 
-            <h4 align="left" >Gripper Pads</h4>
-            <p class="text-justify">
-                
-                Following the printing of the parts, Vitaflex-20 was poured into the mould areas of the gripper. 
-                The Vitaflex ensures that the gripper has a soft section 
-                of material used for gripping the objects (this can be seen as the red section in the image). 
-                Making the design semi-compliant.
-                <br>
-                A Hybrid Deposition Manufacturing (HDM) approach was taken to the design. 
-                This meant that when the molding was done, extra section of the gripper could be removed
-                and tossed aside.
-                <br>
-            </p>
-            <img class="img-fluid" src="images/build.png" width="30%" alt="First Built Design">
-            <br> <br> 
-            <h4 align="left" >Experimental Findings</h4>
-            <p class="text-justify">
-               
-                One of the problems the gripper had is that the fingers were too large. 
-                This meant that when gripping large objects such as the 1.5L bottle, 
-                the fingers could not wrap around very well. The large finger size also meant that 
-                force transmission was hindered by a large degree and pinch grips (with the fingertips) 
-                were almost impossible.
-                
-                <br><br> 
-
-                Therefore, the middle section of the fingers was removed. Leaving a two-joint gripper design. 
-                This greatly improved force transmission and geometric grasping capabilities. 
-                This updated gripper can be seen in image below
-            </p>
-            <img class="img-fluid" src="images/update.png" width="30%" alt="Updated Design">
-
-                 
-        </div>
-      </div>
-    </div>
-  </section>
-  <br>
-
-    <!-- ack -->
-    <div class="container">
-      <div class="row ">
-        <div class="col-12">
-            <h3>Acknowledgements</h3>
-            <hr style="margin-top:0px">
-            <p class="text-justify">
-              I would like to specially thank my Biomechatronics 2020 professor, Minas Liarokapis, without whom this project could not have been completed.
-  
-              I would like to also thank Yale University, their works and previous designs in dexterous grippers were of great use.
-            </p>
-            <hr>
-        </div>
-      </div>
-    </div>
-
-  <!-- rec -->
-  <!-- <div class="container">
-    <div class="row ">
-      <div class="col-12">
-          <h3>Recommendations to other works by me</h3>
-          <hr style="margin-top:0px">
-          <p class="text-justify">
-            Welcome to checkout my  (<a href="http://zju3dv.github.io/neuralrecon/">NeuralRecon</a>) and human reconstruction (<a href="http://zju3dv.github.io/neuralbody">NeuralBody</a> and <a href="http://zju3dv.github.io/Mirrored-Human">Mirrored-Human</a>) in CVPR 2021.
-          </p>
-      </div>
-    </div>
-  </div> -->
-
-  <footer class="text-center" style="margin-bottom:10px; font-size: medium;">
-      <hr>
-      Thanks to <a href="https://lioryariv.github.io/" target="_blank">Lior Yariv</a> for the <a href="https://lioryariv.github.io/idr/" target="_blank">website template</a>.
-  </footer>
-
-  
+<script src="../assets/js/site.js"></script>
 </body>
 </html>

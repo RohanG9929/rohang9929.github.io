@@ -1,164 +1,260 @@
 <!DOCTYPE html>
-<html><head>
-
-		
-<!--
-	 Global site tag (gtag.js) - Google Analytics 
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-141762792-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-141762792-1');
-</script>
--->
-
-<meta charset="UTF-8">
+<html lang="en">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rohan Gangakhedkar's Homepage</title>
-<link href="main_landing/css/aboutPageStyle.css" rel="stylesheet" type="text/css">
-<style type="text/css"></style>
-<link href="https://fonts.googleapis.com/css?display=swap&family=Source+Sans+Pro:400,400italic,200,200italic,700,700italic%7CMontserrat:300,300italic,400,400italic" rel="stylesheet" type="text/css"/>
-<!-- <link rel="icon" href="main_landing/images/favicon.ico" type="image/x-icon">
-<link rel="shortcut icon" href="main_landing/images/favicon.ico" type="image/x-icon">
-	   -->
+<title>Rohan Gangakhedkar — Computer vision &amp; optical metrology</title>
+<meta name="description" content="Senior R&amp;D Engineer at Eyebot. I build the perception and calibration systems inside eye-scanning hardware — stereo depth, infrared photoretinoscopy, and optical metrology.">
+<meta name="author" content="Rohan Gangakhedkar">
 
-<!--The following script tag downloads a font from the Adobe Edge Web Fonts server for use within the web page. We recommend that you do not modify it.-->
-<!-- <script>var __adobewebfontsappname__="dreamweaver"</script><script src="http://use.edgefonts.net/montserrat:n4:default;source-sans-pro:n2:default.js" type="text/javascript"></script> -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rohan Gangakhedkar — Computer vision &amp; optical metrology">
+<meta property="og:description" content="Senior R&D Engineer at Eyebot. Stereo depth, infrared photoretinoscopy, and the calibration work that turns a camera into an instrument.">
+<meta property="og:url" content="https://rohang9929.github.io/">
+<meta property="og:image" content="https://rohang9929.github.io/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 
-<!-- Symbols for Social Bar -->
-<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 40 40" display="none" width="0" height="0">
-	<symbol id="icon-c3c8e1063e3b7f84f6b54712741de139" viewBox="0 0 40 40">
-		<path d="M37.3,15.3v15.3c0,0.8-0.3,1.6-0.9,2.2c-0.6,0.6-1.4,0.9-2.2,0.9H5.8c-0.8,0-1.6-0.3-2.2-0.9s-0.9-1.4-0.9-2.2V15.3 c0.5,0.6,1.2,1.1,2,1.7c4.7,3.1,7.9,5.4,9.6,6.7c0.7,0.5,1.4,0.9,1.8,1.2c0.4,0.3,1,0.6,1.9,0.9c0.7,0.3,1.5,0.5,2.1,0.5l0,0 c0.6,0,1.4-0.2,2.1-0.5c0.7-0.3,1.4-0.6,1.9-0.9c0.4-0.3,1-0.7,1.8-1.2c2.2-1.6,5.4-3.8,9.6-6.7C36.1,16.5,36.7,15.9,37.3,15.3 L37.3,15.3z M37.3,9.6c0,1-0.3,2-0.9,2.9c-0.6,0.9-1.5,1.8-2.4,2.4c-4.9,3.3-7.9,5.4-9,6.2c-0.1,0.1-0.4,0.3-0.8,0.6 c-0.4,0.3-0.7,0.5-1,0.7c-0.3,0.2-0.6,0.4-1,0.6c-0.4,0.2-0.7,0.4-1.1,0.5c-0.4,0.1-0.6,0.2-0.9,0.2l0,0c-0.3,0-0.6-0.1-0.9-0.2 c-0.3-0.1-0.7-0.3-1.1-0.5c-0.4-0.2-0.7-0.4-1-0.6c-0.3-0.2-0.6-0.4-1-0.7c-0.4-0.3-0.7-0.5-0.8-0.6c-1.1-0.8-2.8-2-5.1-3.5 c-2.3-1.6-3.3-2.4-3.7-2.7c-0.8-0.5-1.6-1.2-2.3-2.2s-1-1.9-1-2.6c0-1,0.3-1.9,0.8-2.5c0.5-0.6,1.2-1,2.3-1h28.4 c0.8,0,1.6,0.3,2.2,0.9C37.1,8.1,37.3,8.8,37.3,9.6L37.3,9.6z"/>
-	</symbol>
-	<symbol id="icon-bf393d6ea48a4e69e1ed58a3563b94a5" viewBox="0 0 40 40">
-		<path d="M12.1,13.8v19.1H5.7V13.8C5.7,13.8,12.1,13.8,12.1,13.8z M12.5,7.9c0,0.9-0.3,1.7-1,2.4c-0.7,0.6-1.5,0.9-2.6,0.9h0 c-1.1,0-1.9-0.3-2.5-0.9c-0.6-0.6-1-1.4-1-2.4c0-1,0.3-1.7,1-2.4S7.9,4.6,9,4.6s1.9,0.3,2.6,0.9S12.5,6.9,12.5,7.9z M35,22v11h-6.4 V22.7c0-1.4-0.3-2.4-0.8-3.2c-0.5-0.8-1.3-1.1-2.4-1.1c-0.8,0-1.5,0.2-2,0.7c-0.5,0.4-1,1-1.2,1.7c-0.1,0.4-0.2,0.9-0.2,1.6v10.7 h-6.4c0-5.1,0-9.3,0-12.5s0-5.1,0-5.7l0-0.9H22v2.8h0c0.3-0.4,0.5-0.8,0.8-1.1c0.3-0.3,0.6-0.6,1.1-1c0.5-0.4,1-0.6,1.7-0.8 c0.7-0.2,1.4-0.3,2.2-0.3c2.2,0,4,0.7,5.3,2.2C34.4,17,35,19.1,35,22L35,22z"/>
-	</symbol>
-	<symbol id="icon-a24efa578ae085400c6e8ed9946124af" viewBox="0 0 40 40">
-		<path d="M40,20.6c-0.8,0-1.6,0-2.3,0c-0.3,0-0.7,0-1,0c0,1.3,0,2.5,0,3.7c-0.6,0-1.1,0-1.6,0c0-1.2,0-2.4,0-3.7c-1.1,0-2.2,0-3.3,0 c0-0.5,0-1,0-1.5c1.1,0,2.2,0,3.3,0c0-1.3,0-2.5,0-3.7c0.6,0,1.1,0,1.6,0c0,1.2,0,2.4,0,3.7c1.2,0,2.3,0,3.4,0 C40,19.6,40,20.1,40,20.6z M19.2,39.7c0-1.2,0-2.5,0-3.7c-1.1,0-2.2,0-3.3,0c0-0.5,0-1,0-1.5c1.1,0,2.2,0,3.3,0c0-1.3,0-2.5,0-3.7 c0.5,0,1.1,0,1.6,0c0,1.2,0,2.4,0,3.7c1.1,0,2.2,0,3.3,0c0,0.5,0,1,0,1.5c-1.1,0-2.2,0-3.3,0c0,0.4,0,0.7,0,1.1c0,0.9,0,1.8,0,2.7 C20.3,39.7,19.7,39.7,19.2,39.7z M0,19.3c1.1,0,2.2,0,3.3,0c0-1.2,0-2.4,0-3.6c0.4,0,0.8,0,1.2,0c0,0.3,0,0.6,0,0.8 c0,0.8,0,1.6,0,2.4c0,0.3,0.1,0.4,0.4,0.4c1,0,1.9,0,2.9,0c0,0.4,0,0.7,0,1.1c-1.1,0-2.1,0-3.3,0c0,1.2,0,2.4,0,3.6 c-0.4,0-0.8,0-1.2,0c0-1.2,0-2.4,0-3.5c-1.1,0-2.2,0-3.3,0C0,20.1,0,19.7,0,19.3z M20.6,0.3c0,1.2,0,2.4,0,3.6c1.1,0,2.2,0,3.3,0 c0,0.4,0,0.7,0,1.1c-1.1,0-2.2,0-3.3,0c0,1.2,0,2.4,0,3.6c-0.4,0-0.8,0-1.2,0c0-1.2,0-2.4,0-3.6c-1.1,0-2.2,0-3.3,0 c0-0.4,0-0.7,0-1.1c1.1,0,2.2,0,3.3,0c0-1.2,0-2.5,0-3.7C19.8,0.3,20.2,0.3,20.6,0.3z M26.6,21c-1.8,0-3.6,0-5.4,0c0,2,0,4,0,5.9 c-0.7,0-1.5,0-2.2,0c0-2,0-3.9,0-5.9c-1.8,0-3.6,0-5.5,0c0-0.7,0-1.4,0-2.1c1.8,0,3.6,0,5.4,0c0-2,0-4,0-6c0.8,0,1.5,0,2.2,0 c0,2,0,3.9,0,5.9c1.8,0,3.6,0,5.5,0C26.6,19.6,26.6,20.2,26.6,21z M10.6,28.6c1.7,0,3.3,0,4.9,0c0,0.5,0,1.1,0,1.6 c-1.6,0-3.2,0-4.9,0c0,1.8,0,3.6,0,5.4c-0.7,0-1.3,0-1.9,0c0-1.8,0-3.5,0-5.3c-1.7,0-3.3,0-4.9,0c0-0.6,0-1.1,0-1.6 c1.6,0,3.2,0,4.9,0c0-1.8,0-3.6,0-5.3c0.6,0,1.2,0,1.9,0C10.6,25,10.6,26.8,10.6,28.6z M31.3,28.6c1.7,0,3.3,0,4.9,0 c0,0.5,0,1.1,0,1.6c-1.6,0-3.2,0-4.9,0c0,1.8,0,3.6,0,5.4c-0.6,0-1.2,0-1.9,0c0-1.8,0-3.5,0-5.3c-1.7,0-3.3,0-4.9,0 c0-0.6,0-1.1,0-1.6c1.6,0,3.2,0,4.9,0c0-1.8,0-3.6,0-5.3c0.6,0,1.2,0,1.9,0C31.3,25,31.3,26.8,31.3,28.6z M31.3,9.4 c1.7,0,3.3,0,4.9,0c0,0.6,0,1.1,0,1.6c-1.6,0-3.2,0-4.9,0c0,1.8,0,3.6,0,5.3c-0.6,0-1.2,0-1.9,0c0-1.8,0-3.5,0-5.3 c-1.7,0-3.3,0-4.9,0c0-0.6,0-1.1,0-1.6c1.6,0,3.2,0,4.9,0c0-1.8,0-3.6,0-5.3c0.7,0,1.3,0,1.9,0C31.3,5.9,31.3,7.6,31.3,9.4z M8.8,16.4c0-1.8,0-3.5,0-5.3c-1.7,0-3.3,0-5,0c0-0.6,0-1.1,0-1.6c1.6,0,3.3,0,4.9,0c0-1.8,0-3.6,0-5.3c0.6,0,1.2,0,1.8,0 c0,1.8,0,3.5,0,5.3c1.7,0,3.3,0,5,0c0,0.6,0,1.1,0,1.6c-1.6,0-3.3,0-5,0c0,1.8,0,3.6,0,5.4C10,16.4,9.4,16.4,8.8,16.4z"/>
-	</symbol>
-	<symbol id="icon-8c4b37645de3c276d895d87df51ba614" viewBox="0 0 40 40">
-		<path d="M36,20.3c0,3.5-1,6.6-3.1,9.4c-2,2.8-4.7,4.7-7.9,5.8c-0.4,0.1-0.6,0-0.8-0.1c-0.2-0.2-0.3-0.4-0.3-0.6v-4.4 c0-1.3-0.4-2.3-1.1-3c0.8-0.1,1.5-0.2,2.1-0.4c0.6-0.2,1.3-0.4,2-0.8c0.7-0.4,1.2-0.8,1.7-1.4c0.5-0.5,0.8-1.3,1.1-2.2 s0.4-2,0.4-3.1c0-1.7-0.5-3.1-1.6-4.3c0.5-1.3,0.5-2.7-0.2-4.2c-0.4-0.1-1,0-1.7,0.2c-0.7,0.3-1.4,0.6-1.9,0.9L24,12.5 c-1.3-0.4-2.6-0.5-4-0.5s-2.7,0.2-4,0.5c-0.2-0.2-0.5-0.3-0.9-0.6c-0.4-0.2-0.9-0.5-1.7-0.8c-0.8-0.3-1.4-0.4-1.8-0.3 c-0.6,1.6-0.7,3-0.1,4.2c-1.1,1.2-1.6,2.6-1.6,4.3c0,1.2,0.1,2.2,0.4,3.1s0.6,1.6,1.1,2.2s1,1,1.7,1.4c0.7,0.4,1.3,0.6,2,0.8 c0.6,0.2,1.3,0.3,2.1,0.4c-0.6,0.5-0.9,1.2-1,2.1c-0.3,0.1-0.6,0.2-0.9,0.3c-0.3,0.1-0.7,0.1-1.2,0.1c-0.5,0-0.9-0.1-1.4-0.4 c-0.5-0.3-0.8-0.7-1.2-1.3c-0.3-0.4-0.6-0.8-1-1.1c-0.4-0.3-0.8-0.4-1-0.5L9,26.5c-0.3,0-0.5,0-0.6,0.1c-0.1,0.1-0.1,0.1-0.1,0.2 c0,0.1,0.1,0.2,0.2,0.3c0.1,0.1,0.2,0.2,0.3,0.2l0.1,0.1c0.3,0.1,0.6,0.4,0.9,0.8s0.5,0.7,0.7,1.1l0.2,0.5c0.2,0.5,0.5,1,0.9,1.3 c0.4,0.3,0.9,0.5,1.4,0.6c0.5,0.1,1,0.1,1.4,0.1c0.5,0,0.9,0,1.2-0.1l0.5-0.1c0,0.5,0,1.1,0,1.9c0,0.7,0,1.1,0,1.1 c0,0.2-0.1,0.5-0.3,0.6c-0.2,0.2-0.5,0.2-0.8,0.1c-3.2-1.1-5.8-3-7.9-5.8S4,23.8,4,20.3c0-2.9,0.7-5.6,2.1-8S9.5,7.8,12,6.4 s5.1-2.1,8-2.1s5.6,0.7,8,2.1s4.4,3.4,5.8,5.8S36,17.4,36,20.3L36,20.3z"/>
-	</symbol>
-	<symbol id="icon-82d6e9163d7714bd11465913f03fa49f" viewBox="0 0 40 40">
-		<path d="M34.7,28.1H25v0l-0.8,0l0,0H25V15.7v0c0-0.4-0.3-0.8-0.8-0.8H11.9V5.3c0-0.4,0.3-0.8,0.8-0.8h22.1 c0.4,0,0.8,0.3,0.8,0.8v22C35.5,27.7,35.2,28.1,34.7,28.1z M24.3,15c0.4,0,0.8,0.3,0.8,0.8C25,15.3,24.7,15,24.3,15z M11.9,15.8 c0,6.8,5.5,12.3,12.3,12.3c0,0,0,0,0,0l0.8,0v6.7c0,0.4-0.3,0.8-0.8,0.8h-19c-0.4,0-0.8-0.3-0.8-0.8v-19c0-0.4,0.3-0.8,0.8-0.8h6.7 L11.9,15.8z"/>
-	</symbol>
-	<symbol id="icon-152928a179dd4e9b04bc7ad88d69e76d" viewBox="0 0 40 40">
-		<path d="M8.5,2.5C9,2.7,9.4,3,9.8,3.2c3.6,2.1,7.2,4.1,10.7,6.2c0.7,0.4,0.9,1,0.9,1.8c0,2.4,0,4.7,0,7.1c0,0.5,0.1,0.6,0.6,0.3 c2.9-1.6,5.7-3.3,8.6-4.9c0.4-0.2,0.6-0.2,1,0c0.7,0.4,1.4,0.8,2.1,1.3c0.4,0.3,0.4,0.3,0,0.5c-2.6,1.5-5.3,3-7.9,4.5 c-1.4,0.8-2.7,1.6-4.1,2.3c-0.2,0.1-0.3,0.2-0.3,0.5c0,2.5,0,5,0,7.4c0,0.3,0.1,0.4,0.3,0.6c3,1.7,5.9,3.4,8.8,5 c1.1,0.6,2.2,1.2,3.3,1.9c0.1,0,0.1,0.1,0.3,0.2c-0.3,0.2-0.6,0.3-0.8,0.5c-0.6,0.4-1.3,0.7-1.9,1.1c-0.2,0.1-0.4,0.1-0.6,0 c-3.8-2.1-7.6-4.3-11.4-6.5c-0.7-0.4-1.1-1-1.1-1.8c0-2.1,0-4.2,0-6.2c0-0.7,0-0.7-0.6-0.4c-2.9,1.6-5.8,3.3-8.6,5 c-1.1,0.6-2.7,0.1-3.2-1.1c0-0.1-0.1-0.2-0.2-0.2c0-8,0-16,0-24.1C5.9,4.1,5.9,4,6,3.9C6.2,3.4,6.6,3,7,2.7c0.1-0.1,0.3-0.2,0.4-0.2 C7.8,2.5,8.2,2.5,8.5,2.5z M8.9,26.1C9.1,26,9.2,26,9.3,25.9c2.9-1.7,5.9-3.4,8.8-5.1c0.2-0.1,0.3-0.3,0.3-0.6c0-2.7,0-5.5,0-8.2 c0-0.3-0.1-0.4-0.3-0.6c-2.9-1.7-5.9-3.4-8.8-5C9.2,6.4,9.1,6.3,8.9,6.3C8.9,12.9,8.9,19.4,8.9,26.1z"/>
-	</symbol>
-	<symbol id="icon-dde2be51758928d575c0a7c0f22ce056" viewBox="0 0 40 40">
-		<path d="M40,19.7c0-0.2,0-0.3,0-0.5v0c-0.1-1.7-0.7-3.3-1.7-4.7c-0.4-0.6-0.9-1.2-1.4-1.7c-0.8-0.8-1.7-1.4-2.7-1.9 c-1.5-0.7-3.3-1.1-5.1-1.1c-0.2,0-0.4,0-0.6,0c-1.3,0.1-2.5,0.3-3.7,0.7c-1.2,0.4-2.2,1-3,1.7c-0.2,0.1-0.4,0.3-0.6,0.5l-0.1,0.1 L20.9,13h0l-0.1,0.1l0,0l-0.2,0.2c-0.2,0.2-0.3,0.4-0.5,0.6l0,0l0,0c-0.3,0.4-0.6,0.8-0.8,1.2c-0.1,0.2-0.3,0.5-0.4,0.7l-1.9,3.9 l0,0l-0.1,0.2l-0.2,0.4c-0.4,0.8-0.9,1.7-1.4,2.4c-1.1,1.2-2.4,1.8-4,1.8c-0.1,0-0.2,0-0.3,0c-1,0-1.8-0.3-2.6-0.7 c-0.1,0-0.2-0.1-0.2-0.1c-0.6-0.4-1.1-0.9-1.4-1.6C6.2,21.4,6,20.6,6,19.8c0,0,0,0,0-0.1c0.1-1.3,0.5-2.3,1.5-3.1 c0.2-0.2,0.5-0.4,0.7-0.5c0,0,0.1,0,0.1-0.1c0.7-0.4,1.5-0.6,2.5-0.6l0.3,0c1.5,0.1,2.7,0.5,3.6,1.4l2.9-5.2 c-0.7-0.5-1.5-0.9-2.3-1.2c0,0-0.1,0-0.1,0c-0.1,0-0.2-0.1-0.3-0.1C14,10.1,13,9.9,12,9.8c0,0-0.1,0-0.1,0c-0.2,0-0.3,0-0.5,0 c-0.2,0-0.3,0-0.5,0h-0.1c-1.8,0-3.5,0.4-5,1.1c-1.7,0.8-3.1,2-4.2,3.6c-1,1.6-1.6,3.3-1.7,5.2c0,0.2,0,0.3,0,0.5 C0,22.8,0.9,25,2.8,27c2,2,4.5,3.1,7.6,3.2c0.2,0,0.4,0,0.6,0c1.7,0,3.4-0.3,4.8-0.9c0.4-0.2,0.8-0.4,1.2-0.6l0.5-0.3l0.6-0.4 l0.5-0.4c0.1-0.1,0.3-0.3,0.4-0.4l0.5-0.6l0.2-0.2l0.1-0.1l0.1-0.1c0.8-1.3,3.3-6,3.3-6v0l0.1-0.3l0.1-0.2c0.4-0.7,0.6-1.2,1-1.7 l0,0c0.8-1.2,2.2-2,3.9-2.2c2.8-0.2,5.3,1.6,5.5,4.1c0.2,2.5-1.9,4.7-4.7,5c-0.6,0.1-1.1,0-1.7-0.1l0,0c-2.1-0.4-3.4-1.9-4-2.6 l-2.7,5c0,0,0.8,0.8,1.4,1.3c0.6,0.4,1.3,0.8,1.9,1.1c1.4,0.6,3,1,4.7,1c0.2,0,0.2,0,0.4,0c3.1-0.1,5.8-1.3,7.8-3.3 C39,25,40,22.8,40,20.2v-0.1C40,20,40,19.8,40,19.7L40,19.7z"/>
-	</symbol>
-</svg>
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
 
-<body alink="#282727" vlink="#9b9b9b" link="#9b9b9b">
-	
-<!-- Header content -->
-<header>
-<!--<img src="AboutPageAssets/images/fonitAigolkatan.jpg" alt="sample" width="259"> </div>-->
-<!-- Identity details -->
-	<section class="profileHeader">
-		<!-- Profile photo --> 
-		<img class= "profilePhoto" src="main_landing//images/profile.png" alt="Rohan" width="259"> 
-		<h1>Rohan Gangakhedkar</h1>
-		<h3>Robotics Engineer</h3>
-		<hr>
-		<p align="justify"> 
-			Hi, I'm Rohan, a fresh Mechatronics and Robotics Master's graduate from NYU (May 2023). I specialize in C++, Python, and Matlab programming;  
-			circuit and PCB design, mechanical design, sensor fusion, and machine vision. My goal is to contribute to the growing robotics industry, designing 
-			and developing robots to perform complex tasks and ease the burden on humans. See my completed projects below.
-
-<!-- 			
-			Hi, my name is Rohan. I am a soon to be graduate with a Master of Science in Mechatronics and Robotics (May 2023) from New York University (NYU) and
-			I am looking to make an impact in the USA with a career in Robotics and Automation.
-			<br><br>
-			My experience includes many years of C++, Python and Matlab programming. Circuit and PCB design have been a core focus of my projects and work experience as well. 
-			My mechanical design experience encompasses rapid prototyping and the use of many CAD software packages (Solidworks, AutoCAD, Fusion 360, CREO). 
-			I have a strong background in sensor fusion and machine vision applications. I also excel with machine learning frameworks and algorithms, such as Tensorflow and PyTorch.
-			<br><br>
-			As for my future, I hope to work in a multidisciplinary team and meaningfully contribute to the rapidly growing robotics industry. Designing and developing robots to perform complex tasks for us, easing the burden on humans.
-			<br><br>
-			Below you can see a list of my completed project work.
-			<br> -->
-		</p>
-		<hr>
-	</section>
-
-<!-- Links to Social network accounts -->
-<div id="info-buttons">
-	<ul id="icons03" class="style1 icons">
-		<li>
-			<a class="n01" href="mailto:rohang9929@gmail.com" aria-label="Email">
-				<svg>
-					<use xlink:href="#icon-c3c8e1063e3b7f84f6b54712741de139"></use>
-				</svg>
-				<span class="label">Email</span>
-			</a>
-		</li>
-		<li>
-			<a class="n02" href="https://linkedin.com/in/rohan-gangakhedkar" aria-label="LinkedIn">
-				<svg>
-					<use xlink:href="#icon-bf393d6ea48a4e69e1ed58a3563b94a5"></use>
-				</svg>
-				<span class="label">LinkedIn</span>
-			</a>
-		</li>
-	
-		<li>
-			<a class="n04" href="https://github.com/rohang9929" aria-label="GitHub">
-				<svg>
-					<use xlink:href="#icon-8c4b37645de3c276d895d87df51ba614"></use>
-				</svg>
-				<span class="label">GitHub</span>
-			</a>
-		</li>
-		<li>
-			<a class="n05" href="resume/Resume - Rohan Gangakhedkar.pdf" aria-label="Resume">
-				<svg>
-					<use xlink:href="#icon-82d6e9163d7714bd11465913f03fa49f"></use>
-				</svg>
-				<span class="label">Resume</span>
-			</a>
-		</li>
-	</ul>
-</div>	
+<header class="head">
+  <div class="head__in">
+    <a class="head__name" href="./">Rohan Gangakhedkar<span>.</span></a>
+    <nav class="head__nav">
+      <a href="#work">Work</a>
+      <a href="projects/">Projects</a>
+      <a href="#about" class="is-hide-xs">About</a>
+      <a href="resume/" class="is-cta">Résumé</a>
+    </nav>
+  </div>
 </header>
 
-<br>
-<br>
+<main>
 
-<!-- content -->
-<section class="main">
-	<section class="mainContent"> 
-	<!-- Previous experience details -->
-		<script src="main_landing/js/projects.js">
-		</script>	
-	</section>
-	<br>
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="shell">
+    <div class="hero__grid">
 
-	<section class="resume">
-		<hr>
-		<h2 class="sectionTitle">Resume</h2>
-		<div id="image05" class="image">
-			<a href="resume/Resume - Rohan Gangakhedkar.pdf" class="frame deferred">
-				<img src="main_landing/images/resume.png" alt=""/>
-			</a>
-		</div>
-		<br>
-		<hr>
-	</section>
+      <div class="hero__txt">
+        <p class="kicker">Senior R&amp;D Engineer &nbsp;·&nbsp; Eyebot &nbsp;·&nbsp; Boston</p>
+        <h1 class="display hero__title">Bringing machine<br>vision <em>into focus.</em></h1>
+        <p class="lede">
+          I build the perception and calibration systems inside eye-scanning hardware —
+          stereo depth, infrared photoretinoscopy, and the unglamorous measurement work
+          that turns a camera into an instrument a clinic can trust.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--solid" href="#work">See the work</a>
+          <a class="btn" href="resume/">Résumé</a>
+        </div>
+      </div>
+
+      <!-- an aperture: brass blades, an octagonal opening, ground glass behind -->
+      <div class="lens" aria-hidden="true">
+        <div class="lens__ring lens__ring--1"></div>
+        <div class="lens__ticks"></div>
+        <div class="lens__ring lens__ring--2"></div>
+        <div class="lens__glass">
+          <svg viewBox="0 0 284 284" role="img" aria-label="An optical aperture">
+            <defs>
+              <radialGradient id="glass" cx="36%" cy="28%" r="82%">
+                <stop offset="0%"  stop-color="#3B4A55"/>
+                <stop offset="46%" stop-color="#1A242C"/>
+                <stop offset="100%" stop-color="#080D11"/>
+              </radialGradient>
+              <linearGradient id="blades" x1="12%" y1="0%" x2="88%" y2="100%">
+                <stop offset="0%"   stop-color="#E3C46B"/>
+                <stop offset="34%"  stop-color="#B08D22"/>
+                <stop offset="62%"  stop-color="#7A6318"/>
+                <stop offset="100%" stop-color="#C9A227"/>
+              </linearGradient>
+              <radialGradient id="bloom" cx="34%" cy="26%" r="46%">
+                <stop offset="0%"   stop-color="#EAF2F6" stop-opacity=".34"/>
+                <stop offset="100%" stop-color="#EAF2F6" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+
+            <!-- ground glass, seen through the opening -->
+            <circle cx="142" cy="142" r="142" fill="url(#glass)"/>
+
+            <!-- the blade assembly: a disc with an octagonal bite taken out -->
+            <path fill="url(#blades)" fill-rule="evenodd" d="
+              M142,0 A142,142 0 1,1 141.9,0 Z
+              M219.6,174.1 L174.1,219.6 L109.9,219.6 L64.4,174.1
+              L64.4,109.9 L109.9,64.4 L174.1,64.4 L219.6,109.9 Z"/>
+
+            <!-- blade seams, one per leaf -->
+            <g stroke="#0E0B08" stroke-opacity=".38" stroke-width="1.2" fill="none">
+              <line x1="219.6" y1="174.1" x2="249.9" y2="234.3"/>
+              <line x1="219.6" y1="174.1" x2="249.9" y2="234.3" transform="rotate(45 142 142)"/>
+              <line x1="219.6" y1="174.1" x2="249.9" y2="234.3" transform="rotate(90 142 142)"/>
+              <line x1="219.6" y1="174.1" x2="249.9" y2="234.3" transform="rotate(135 142 142)"/>
+              <line x1="219.6" y1="174.1" x2="249.9" y2="234.3" transform="rotate(180 142 142)"/>
+              <line x1="219.6" y1="174.1" x2="249.9" y2="234.3" transform="rotate(225 142 142)"/>
+              <line x1="219.6" y1="174.1" x2="249.9" y2="234.3" transform="rotate(270 142 142)"/>
+              <line x1="219.6" y1="174.1" x2="249.9" y2="234.3" transform="rotate(315 142 142)"/>
+            </g>
+
+            <!-- inner lip, then the light sitting on the glass -->
+            <path fill="none" stroke="#F0DFA4" stroke-opacity=".5" stroke-width="1" d="
+              M219.6,174.1 L174.1,219.6 L109.9,219.6 L64.4,174.1
+              L64.4,109.9 L109.9,64.4 L174.1,64.4 L219.6,109.9 Z"/>
+            <circle cx="142" cy="142" r="142" fill="url(#bloom)"/>
+          </svg>
+        </div>
+      </div>
+
+    </div>
+  </div>
 </section>
 
-<script src="main_landing/js/projectPages.js">
-</script> 
+<!-- ============ WORK ============ -->
+<section class="sec" id="work">
+  <div class="shell">
+    <div class="sec__head">
+      <h2 class="sec__title">Work</h2>
+      <span class="sec__num">01 — Professional</span>
+    </div>
 
+    <div class="entry reveal">
+      <div class="entry__when">
+        <b>Nov 2025 — Present</b>
+        <span>Boston, USA</span>
+      </div>
+      <div class="entry__what">
+        <h3 class="entry__role">Senior R&amp;D Engineer</h3>
+        <p class="entry__org">Eyebot</p>
+        <ul>
+          <li>Designed and shipped the eyescanner's <b>pupillary distance</b> measurement system from scratch on stereo-depth cameras, with an <b>ML calibration model</b> mapping camera geometry to a pixel-to-millimetre scale — <span class="num">0.57 mm</span> mean error, a ≈3× accuracy improvement, deployed fleet-wide.</li>
+          <li>Developed the <b>facetracking algorithm</b> — real-time face detection and 3D localization on Luxonis OAK-D stereo cameras — driving <b>closed-loop</b> linear and angular motor control to align the optics to a user's eyes, with an open-loop feed-forward stage when camera feedback drops out.</li>
+          <li>Built the world's fastest <b>binocular lensometer</b> from scratch, including the core lens border-detection and progressive-lens detection algorithms, extracting SPH, CYL, AXIS and PD from a user's glasses.</li>
+          <li>Developed the infrared <b>photoretinoscopy</b> pipeline — pupil detection, slope extraction, real-time prescription — and a diopter calibration curve that cut prescription error ≈30% below the prior production system.</li>
+          <li>Created the internal <b>factory test suite</b> through which all kiosk calibration and bring-up is performed, now standard across manufacturing; owned the full release lifecycle.</li>
+        </ul>
+      </div>
+    </div>
 
-<footer class="text-center">
-  <p class="footerDisclaimer">
-  Thanks to <a href="https://lioryariv.github.io/" target="_blank">Lior Yariv</a> for the <a href="https://lioryariv.github.io" target="_blank">website template</a>.
-  <span></span></p>
-  <p class="footerNote"></p>
+    <div class="entry reveal">
+      <div class="entry__when">
+        <b>Mar 2024 — Nov 2025</b>
+        <span>Boston, USA</span>
+      </div>
+      <div class="entry__what">
+        <h3 class="entry__role">R&amp;D Engineer</h3>
+        <p class="entry__org">Eyebot</p>
+        <ul>
+          <li>Optimized lens-scanning software in <b>Python</b> for a significant increase in processing speed, and implemented calibration routines for the eye- and lens-scanning hardware.</li>
+          <li>Designed and fabricated mechanical calibration <b>"eyes"</b> via rapid prototyping, and built a reusable repeatability-testing framework used to validate the eye- and lens-scanning fleet.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="entry reveal">
+      <div class="entry__when">
+        <b>Sep 2023 — Mar 2024</b>
+        <span>Boston, USA</span>
+      </div>
+      <div class="entry__what">
+        <h3 class="entry__role">R&amp;D Engineering Intern</h3>
+        <p class="entry__org">Eyebot</p>
+        <ul>
+          <li>Performed <b>data analysis</b> on eye data from clinic operations to identify and correct errors, improving the accuracy and reliability of Eyebot's equipment.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="entry reveal">
+      <div class="entry__when">
+        <b>2022 — 2023</b>
+        <span>New York, USA</span>
+      </div>
+      <div class="entry__what">
+        <h3 class="entry__role">Robotics Research Assistant</h3>
+        <p class="entry__org">New York University · AI4CE Lab</p>
+        <ul>
+          <li>Designed and integrated a <b>PCB</b> with an <b>NVIDIA Jetson</b> to unify the systems of a mobile 3D-printing robot.</li>
+          <li>Managed the design and creation of a <b>multi-DOF robotic arm</b>, enabling optimized control for 3D printing.</li>
+          <li>Built a simulation environment in <b>Gazebo</b>, Python and <b>ROS</b> to validate the robot's systems.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="sec" id="about">
+  <div class="shell">
+    <div class="sec__head">
+      <h2 class="sec__title">About</h2>
+      <span class="sec__num">02 — Background</span>
+    </div>
+
+    <div class="about">
+      <div class="reveal">
+        <p class="lede">
+          I work where cameras stop being cameras and start being instruments. That means
+          stereo geometry, infrared optics, and calibration — the part of computer vision
+          where a number has to be right, not merely plausible, because somebody is going
+          to wear the answer on their face.
+        </p>
+        <p class="lede">
+          At Eyebot I own the measurement stack of a self-service eye exam: finding a face
+          in 3D and driving motors to meet it, reading a prescription out of infrared
+          reflections, and pulling SPH, CYL and AXIS out of a pair of glasses. Most of the
+          work is proving the thing is accurate — mechanical calibration eyes, repeatability
+          rigs, clinical studies, and the factory tests that let a kiosk leave the building.
+        </p>
+        <p class="lede">
+          Before that: a master's at NYU in mechatronics and robotics, research on mobile
+          3D-printing robots at the AI4CE Lab, and a mechatronics degree in Auckland. The
+          projects below are from that period — controls, perception and a fair amount of
+          building things that move.
+        </p>
+      </div>
+
+      <div class="reveal">
+        <dl class="spec">
+          <div class="spec__row"><dt>Now</dt><dd>Senior R&amp;D Engineer, Eyebot <span>— Boston, MA</span></dd></div>
+          <div class="spec__row"><dt>Education</dt><dd>MS Mechatronics &amp; Robotics, NYU <span>— GPA 3.97, 2023</span><br>BE (Hons) Mechatronics, Auckland <span>— First Class Honours, 2020</span></dd></div>
+          <div class="spec__row"><dt>Languages</dt><dd>Python</dd></div>
+          <div class="spec__row"><dt>Vision &amp; ML</dt><dd>OpenCV, PyTorch, TensorFlow <span>— detection &amp; segmentation, stereo depth, camera calibration</span></dd></div>
+          <div class="spec__row"><dt>Hardware</dt><dd>NVIDIA Jetson, Raspberry Pi, Luxonis OAK-D <span>— RS485 / I²C / UART</span></dd></div>
+          <div class="spec__row"><dt>Tools</dt><dd>ROS, Gazebo, Google Cloud, Git</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot" id="contact">
+  <div class="shell foot__in">
+    <div class="foot__cta">
+      <p class="kicker kicker--muted">Get in touch</p>
+      <p class="display" style="margin-top:14px">Always happy to talk <em>optics, vision<br>and hard measurements.</em></p>
+      <div class="foot__links">
+        <a href="mailto:rohang9929@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/rohan-gangakhedkar/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/RohanG9929" target="_blank" rel="noopener">GitHub</a>
+        <a href="resume/">Résumé</a>
+      </div>
+    </div>
+    <div class="foot__meta">
+      Auckland → New York → Boston<br>
+      © <span id="yr">2026</span> Rohan Gangakhedkar
+    </div>
+  </div>
 </footer>
 
-</body></html>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
