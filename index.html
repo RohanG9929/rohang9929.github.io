@@ -132,14 +132,14 @@
         <h3 class="entry__role">Senior R&amp;D Engineer</h3>
         <p class="entry__org">Eyebot</p>
         <ul>
-          <li>Built the kiosk's <b>lensometer</b>, including the version kiosks run today, which reads single-vision, bifocal and progressive glasses.</li>
-          <li>Rewrote the <b>eyescanner software</b> from the ground up, with pupil-based <b>autofocus</b>, small-pupil handling, <b>confidence scoring</b> and offline scan replay; recalibrated it with mechanical eyes and clinical data; shipped fleet-wide.</li>
-          <li>Built the <b>pupillary distance (PD)</b> system on <b>stereo-depth</b> cameras, using a <b>neural-network calibration model</b> to convert pixels to millimetres; cut mean absolute error from 1.68 mm to <span class="num">0.57 mm</span> in testing.</li>
-          <li>Fixed a <b>firmware race condition</b> in the motors' <b>RS-485</b> communication, first on the kiosk side with no reflashing, then in the <b>C</b> firmware; wrote a <b>bootloader</b> for updating boards over the existing bus (in testing).</li>
-          <li>Co-developed and now own the <b>factory test app</b> used to calibrate, set up and check kiosks before they ship, including a <b>simulator</b> that runs full operator sessions without hardware.</li>
-          <li>Improved <b>face tracking</b> and camera reliability: led the move to the <b>Luxonis OAK-D</b> cameras' new software platform, added crash recovery, and kept the kiosk's own infrared reflections out of the image.</li>
-          <li>Prepared kiosks and built the analysis for 2026 <b>validation studies</b> against clinical reference instruments.</li>
-          <li>Brought up pre-production kiosks and documented build issues for the manufacturer; set up or extended <b>automated testing</b> across five device and tool repositories; led an engineering intern.</li>
+          <li>Developed and shipped a <b>new lensometer measurement method</b> for single-vision, bifocal and progressive glasses, with <b>2× tighter</b> agreement on sphere and cylinder, <b>2.5×</b> on axis and <b>3×</b> on ADD against a reference analyzer (79 pairs, 5 kiosks). It <b>passed all four accuracy targets</b>.</li>
+          <li>Rewrote the <b>eyescanner software</b> from the ground up and shipped it <b>fleet-wide</b>, with pupil-based <b>autofocus</b>, on-device <b>confidence scoring</b> and a new calibration that <b>cut prescription error 35%</b> below production.</li>
+          <li>Designed and shipped the <b>pupillary distance (PD)</b> system from scratch on <b>stereo-depth</b> cameras; a <b>neural-network calibration model</b> made it <b>3× more accurate</b>, cutting mean error from 1.68 mm to <span class="num">0.57 mm</span>.</li>
+          <li>Solved intermittent motor failures by tracing them to a <b>firmware race condition</b> in <b>RS-485</b> communication. Shipped a software fix with no reflashing: hardware tests went from failing within 10 sessions to <b>145 sessions with zero failures</b>. Also fixed the <b>C</b> firmware and wrote a <b>bootloader</b> to update boards over the existing bus (in testing).</li>
+          <li>Co-developed and now own the <b>factory test app</b> that every kiosk goes through for calibration, setup and checks before it ships, backed by <b>5,000+ automated tests</b> and a full <b>simulator</b> that needs no hardware.</li>
+          <li>Developed the <b>face tracking</b> that aligns the optics to a user's eyes: real-time <b>3D localization</b> on <b>Luxonis OAK-D</b> cameras driving <b>closed-loop motor control</b>, with crash recovery and infrared-reflection avoidance.</li>
+          <li>Prepared kiosks and built the analysis for <b>three clinical studies</b> in 2026 against reference instruments.</li>
+          <li>Merged <b>280+ pull requests</b> across 20 repositories in 2026, brought up pre-production kiosks with the manufacturer, set up or extended <b>automated testing</b> in five repositories, and led an engineering intern.</li>
         </ul>
       </div>
     </div>
