@@ -132,11 +132,14 @@
         <h3 class="entry__role">Senior R&amp;D Engineer</h3>
         <p class="entry__org">Eyebot</p>
         <ul>
-          <li>Designed and shipped the eyescanner's <b>pupillary distance</b> measurement system from scratch on stereo-depth cameras, with an <b>ML calibration model</b> mapping camera geometry to a pixel-to-millimetre scale — <span class="num">0.57 mm</span> mean error, a ≈3× accuracy improvement, deployed fleet-wide.</li>
-          <li>Developed the <b>facetracking algorithm</b> — real-time face detection and 3D localization on Luxonis OAK-D stereo cameras — driving <b>closed-loop</b> linear and angular motor control to align the optics to a user's eyes, with an open-loop feed-forward stage when camera feedback drops out.</li>
-          <li>Built the world's fastest <b>binocular lensometer</b> from scratch, including the core lens border-detection and progressive-lens detection algorithms, extracting SPH, CYL, AXIS and PD from a user's glasses.</li>
-          <li>Developed the infrared <b>photoretinoscopy</b> pipeline — pupil detection, slope extraction, real-time prescription — and a diopter calibration curve that cut prescription error ≈30% below the prior production system.</li>
-          <li>Created the internal <b>factory test suite</b> through which all kiosk calibration and bring-up is performed, now standard across manufacturing; owned the full release lifecycle.</li>
+          <li>Built the kiosk's <b>lensometer</b>, including the version kiosks run today, which reads single-vision, bifocal and progressive glasses.</li>
+          <li>Rewrote the <b>eyescanner software</b> from the ground up, with pupil-based <b>autofocus</b>, small-pupil handling, <b>confidence scoring</b> and offline scan replay; recalibrated it with mechanical eyes and clinical data; shipped fleet-wide.</li>
+          <li>Built the <b>pupillary distance (PD)</b> system on <b>stereo-depth</b> cameras, using a <b>neural-network calibration model</b> to convert pixels to millimetres; cut mean absolute error from 1.68 mm to <span class="num">0.57 mm</span> in testing.</li>
+          <li>Fixed a <b>firmware race condition</b> in the motors' <b>RS-485</b> communication, first on the kiosk side with no reflashing, then in the <b>C</b> firmware; wrote a <b>bootloader</b> for updating boards over the existing bus (in testing).</li>
+          <li>Co-developed and now own the <b>factory test app</b> used to calibrate, set up and check kiosks before they ship, including a <b>simulator</b> that runs full operator sessions without hardware.</li>
+          <li>Improved <b>face tracking</b> and camera reliability: led the move to the <b>Luxonis OAK-D</b> cameras' new software platform, added crash recovery, and kept the kiosk's own infrared reflections out of the image.</li>
+          <li>Prepared kiosks and built the analysis for 2026 <b>validation studies</b> against clinical reference instruments.</li>
+          <li>Brought up pre-production kiosks and documented build issues for the manufacturer; set up or extended <b>automated testing</b> across five device and tool repositories; led an engineering intern.</li>
         </ul>
       </div>
     </div>
@@ -150,8 +153,8 @@
         <h3 class="entry__role">R&amp;D Engineer</h3>
         <p class="entry__org">Eyebot</p>
         <ul>
-          <li>Optimized lens-scanning software in <b>Python</b> for a significant increase in processing speed, and implemented calibration routines for the eye- and lens-scanning hardware.</li>
-          <li>Designed and fabricated mechanical calibration <b>"eyes"</b> via rapid prototyping, and built a reusable repeatability-testing framework used to validate the eye- and lens-scanning fleet.</li>
+          <li>Built the kiosk's first <b>binocular lensometer</b> from scratch in <b>Python</b>, including lens detection and <b>progressive-lens detection</b>, to measure SPH, CYL, AXIS and ADD.</li>
+          <li>Developed the <b>calibration rig</b> software for the eye- and lens-scanning hardware and a <b>repeatability-testing framework</b> used to validate both; led data collection for a 2025 clinical study.</li>
         </ul>
       </div>
     </div>
@@ -165,7 +168,7 @@
         <h3 class="entry__role">R&amp;D Engineering Intern</h3>
         <p class="entry__org">Eyebot</p>
         <ul>
-          <li>Performed <b>data analysis</b> on eye data from clinic operations to identify and correct errors, improving the accuracy and reliability of Eyebot's equipment.</li>
+          <li>Analyzed eye data from clinic operations to find and correct errors, improving equipment accuracy.</li>
         </ul>
       </div>
     </div>
@@ -179,9 +182,8 @@
         <h3 class="entry__role">Robotics Research Assistant</h3>
         <p class="entry__org">New York University · AI4CE Lab</p>
         <ul>
-          <li>Designed and integrated a <b>PCB</b> with an <b>NVIDIA Jetson</b> to unify the systems of a mobile 3D-printing robot.</li>
-          <li>Managed the design and creation of a <b>multi-DOF robotic arm</b>, enabling optimized control for 3D printing.</li>
-          <li>Built a simulation environment in <b>Gazebo</b>, Python and <b>ROS</b> to validate the robot's systems.</li>
+          <li>Designed a <b>PCB</b> with an <b>NVIDIA Jetson</b> to unify the systems of a mobile 3D-printing robot, and led the design of its <b>multi-DOF arm</b>.</li>
+          <li>Built a <b>Gazebo</b>, <b>Python</b> and <b>ROS</b> simulation of the robot, and a topological mapping system using VLAD.</li>
         </ul>
       </div>
     </div>
@@ -224,10 +226,10 @@
         <dl class="spec">
           <div class="spec__row"><dt>Now</dt><dd>Senior R&amp;D Engineer, Eyebot <span>— Boston, MA</span></dd></div>
           <div class="spec__row"><dt>Education</dt><dd>MS Mechatronics &amp; Robotics, NYU <span>— GPA 3.97, 2023</span><br>BE (Hons) Mechatronics, Auckland <span>— First Class Honours, 2020</span></dd></div>
-          <div class="spec__row"><dt>Languages</dt><dd>Python</dd></div>
-          <div class="spec__row"><dt>Vision &amp; ML</dt><dd>OpenCV, PyTorch, TensorFlow <span>— detection &amp; segmentation, stereo depth, camera calibration</span></dd></div>
-          <div class="spec__row"><dt>Hardware</dt><dd>NVIDIA Jetson, Raspberry Pi, Luxonis OAK-D <span>— RS485 / I²C / UART</span></dd></div>
-          <div class="spec__row"><dt>Tools</dt><dd>ROS, Gazebo, Google Cloud, Git</dd></div>
+          <div class="spec__row"><dt>Languages</dt><dd>Python, C, C++, Swift, JavaScript</dd></div>
+          <div class="spec__row"><dt>Vision &amp; ML</dt><dd>OpenCV, PyTorch, TensorFlow, scikit-learn <span>— segmentation, stereo depth, camera calibration</span></dd></div>
+          <div class="spec__row"><dt>Hardware</dt><dd>NVIDIA Jetson, Raspberry Pi, Luxonis OAK-D, STM32 <span>— RS-485 / I²C / UART, PCB design (Altium)</span></dd></div>
+          <div class="spec__row"><dt>Tools</dt><dd>Google Cloud, GitHub Actions, pytest, Linux, ROS, Git, SolidWorks</dd></div>
         </dl>
       </div>
     </div>
