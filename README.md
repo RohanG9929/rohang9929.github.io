@@ -14,7 +14,7 @@ resume/index.html           résumé (print stylesheet → "Download as PDF")
 <project>/index.html        one page per project (generated)
 assets/
   css/site.css              the whole design system
-  js/site.js                card motion, scroll reveal
+  js/site.js                scroll reveal
   data/projects.json        single source of truth for the project list
   img/                      social card, card thumbnails, favicons
 tools/                      regeneration scripts (not shipped to visitors)
@@ -43,14 +43,17 @@ python3 tools/build_cards.py       # projects.json  -> projects/index.html
 python3 tools/build_projects.py    # project content -> the 8 project pages
 ```
 
-Project page prose lives in `PAGES` inside `tools/build_projects.py`; the card
+The projects page shows one line drawing per project, drawn as SVG in
+`tools/project_drawings.py`. A new project needs a drawing there under its slug.
+
+Project page prose lives in `PAGES` inside `tools/build_projects.py`; the project
 list and metadata live in `assets/data/projects.json`. Don't hand-edit the
 generated pages — the next run overwrites them.
 
 Three more, rarely needed:
 
-- `tools/build_thumbs.py` — 800×600 card crops into `assets/img/cards/`. The raw
-  project images are up to 1.6 MB each; the cards never show them that large.
+- `tools/build_thumbs.py` — 800×600 photo crops into `assets/img/cards/`. The
+  projects page used these before the drawings; nothing links to them now.
 - `tools/build_og.py` — the social preview card at `assets/img/og.jpg`.
 - `tools/build_favicon.py` — `favicon.ico`, matching `favicon.svg`.
 
@@ -63,8 +66,7 @@ Two kinds of image in the project folders are derived, not original:
   frame rate with a shared 256-colour palette and no dithering, roughly half the
   bytes at the same playback speed.
 - `poster.jpg` — a single frame lifted from the animation, chosen mid-clip so
-  the subject is actually in shot. Cards show the poster and only fetch the
-  animation on hover.
+  the subject is actually in shot.
 
 The full-frame-rate originals and the script that re-encoded them were removed
 once the derived files were final. The last commit containing them is

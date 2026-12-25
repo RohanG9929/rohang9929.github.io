@@ -9,45 +9,21 @@ directly. Re-run this whenever projects.json changes.
 import json
 import pathlib
 
+from project_drawings import svg
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
 def card(p):
     slug = p["slug"]
-    # 800x600 crop from tools/build_thumbs.py — the raw sources are up to
-    # 1.6 MB each and the card never shows them larger than a few hundred px.
-    poster = f'../assets/img/cards/{slug}.jpg'
-    motion = p.get("motion")
-
-    layers = [
-        f'<img class="pcard__poster" src="{poster}" alt="" width="800" height="600" '
-        f'loading="lazy" decoding="async">'
-    ]
-    cls = "pcard"
-    if motion:
-        cls += " has-motion"
-        if motion["type"] == "video":
-            layers.append(
-                f'<video class="pcard__motion" muted loop playsinline preload="none" '
-                f'data-src="../{slug}/{motion["src"]}" aria-hidden="true"></video>'
-            )
-        else:
-            layers.append(
-                f'<img class="pcard__motion" alt="" data-src="../{slug}/{motion["src"]}" '
-                f'aria-hidden="true">'
-            )
-        layers.append('<span class="pcard__iris"></span>')
-
-    return f"""      <a class="{cls}" href="../{slug}/">
-        <div class="pcard__frame">
-          <span class="pcard__tag">{p["tag"]}</span>
-          {chr(10).join("          " + l for l in layers).strip()}
+    return f"""      <a class="proj reveal" href="../{slug}/">
+        <div class="proj__when"><b>{p["year"]}</b><span>{p["tag"]}</span></div>
+        <div class="proj__what">
+          <h3 class="proj__title">{p["title"]}</h3>
+          <p class="proj__org">{p["org"]}</p>
+          <p class="proj__blurb">{p["blurb"]}</p>
         </div>
-        <div class="pcard__body">
-          <h3 class="pcard__title">{p["title"]}</h3>
-          <p class="pcard__meta">{p["year"]} <i>/</i> {p["org"]}</p>
-          <p class="pcard__blurb">{p["blurb"]}</p>
-        </div>
+        <div class="proj__lens">{svg(slug)}</div>
       </a>"""
 
 
@@ -92,13 +68,13 @@ PAGE = """<!DOCTYPE html>
       <span class="sec__num">Academic · 2020–2023</span>
     </div>
 
-    <p class="lede" style="margin:-16px 0 44px">
+    <p class="lede" style="margin:-16px 0 20px">
       Coursework and research from my master's at NYU and my degree in Auckland —
       perception, optimal control, reinforcement learning and mechanical design.
       It predates my work at Eyebot, but it is where most of this started.
     </p>
 
-    <div class="grid">
+    <div class="projs">
 {cards}
     </div>
   </div>
@@ -137,7 +113,7 @@ def main():
     (out / "index.html").write_text(
         PAGE.format(cards="\n".join(card(p) for p in projects)), encoding="utf-8"
     )
-    print(f"wrote projects/index.html with {len(projects)} cards")
+    print(f"wrote projects/index.html with {len(projects)} projects")
 
 
 if __name__ == "__main__":
