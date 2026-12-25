@@ -132,14 +132,14 @@
         <h3 class="entry__role">Senior R&amp;D Engineer</h3>
         <p class="entry__org">Eyebot</p>
         <ul>
-          <li>Developed and shipped a <b>new lensometer measurement method</b> for single-vision, bifocal and progressive glasses, with <b>2× tighter</b> agreement on sphere and cylinder, <b>2.5×</b> on axis and <b>3×</b> on ADD against a reference analyzer (79 pairs, 5 kiosks). It <b>passed all four accuracy targets</b>.</li>
-          <li>Rewrote the <b>eyescanner software</b> from the ground up and shipped it <b>fleet-wide</b>, with pupil-based <b>autofocus</b>, on-device <b>confidence scoring</b> and a new calibration that <b>cut prescription error 35%</b> below production.</li>
-          <li>Designed and shipped the <b>pupillary distance (PD)</b> system from scratch on <b>stereo-depth</b> cameras; a <b>neural-network calibration model</b> made it <b>3× more accurate</b>, cutting mean error from 1.68 mm to <span class="num">0.57 mm</span>.</li>
-          <li>Solved intermittent motor failures by tracing them to a <b>firmware race condition</b> in <b>RS-485</b> communication. Shipped a software fix with no reflashing: hardware tests went from failing within 10 sessions to <b>145 sessions with zero failures</b>. Also fixed the <b>C</b> firmware and wrote a <b>bootloader</b> to update boards over the existing bus (in testing).</li>
-          <li>Co-developed and now own the <b>factory test app</b> that every kiosk goes through for calibration, setup and checks before it ships, backed by <b>5,000+ automated tests</b> and a full <b>simulator</b> that needs no hardware.</li>
-          <li>Developed the <b>face tracking</b> that aligns the optics to a user's eyes: real-time <b>3D localization</b> on <b>Luxonis OAK-D</b> cameras driving <b>closed-loop motor control</b>, with crash recovery and infrared-reflection avoidance.</li>
-          <li>Prepared kiosks and built the analysis for <b>three clinical studies</b> in 2026 against reference instruments.</li>
-          <li>Merged <b>280+ pull requests</b> across 20 repositories in 2026, brought up pre-production kiosks with the manufacturer, set up or extended <b>automated testing</b> in five repositories, and led an engineering intern.</li>
+          <li>Built the <b>computer vision</b> pipeline that reads a prescription from camera images of a pair of glasses, using <b>image segmentation</b>, <b>homography</b>, <b>signal processing</b> and <b>feature detection</b> of bifocal and progressive zones. Agreement with a reference analyzer became <b>2× tighter</b> on sphere and cylinder, <b>2.5×</b> on axis and <b>3×</b> on ADD.</li>
+          <li>Rewrote the <b>infrared eye-scanning</b> software in Python and OpenCV: <b>pupil detection and tracking</b>, <b>autofocus</b>, glare removal by <b>inpainting</b>, <b>curve fitting</b> and confidence scoring. Cut prescription error <b>35%</b> below production; shipped fleet-wide.</li>
+          <li>Trained a <b>neural network</b> (scikit-learn) on <b>stereo-depth</b> and <b>ArUco marker</b> calibration data to measure pupillary distance (PD), making it <b>3× more accurate</b>: mean error fell from 1.68 mm to <span class="num">0.57 mm</span>.</li>
+          <li>Built real-time <b>face tracking</b> on OAK-D cameras, combining neural-network <b>face detection</b>, <b>3D localization</b> and a <b>regression</b> model that drives <b>closed-loop motor control</b> to align the optics with a user's eyes.</li>
+          <li>Debugged <b>embedded C</b> firmware (<b>STM32</b>, <b>RS-485</b>) and found the <b>race condition</b> behind motor failures. The fix took hardware tests from failing within 10 sessions to <b>145 with zero failures</b>. Wrote a <b>bootloader</b> for remote board updates (in testing).</li>
+          <li>Co-developed and now own the Python <b>factory test app</b> that calibrates and checks every kiosk before it ships, with <b>5,000+ automated tests</b>, <b>CI</b> on GitHub Actions and a full <b>hardware simulator</b>.</li>
+          <li>Built the <b>statistical analysis</b> (<b>Bland-Altman</b> agreement, repeatability) for <b>three clinical studies</b> in 2026.</li>
+          <li>Merged <b>280+ pull requests</b> across 20 repositories in 2026, brought up pre-production hardware with the manufacturer, and led an engineering intern.</li>
         </ul>
       </div>
     </div>
@@ -153,7 +153,7 @@
         <h3 class="entry__role">R&amp;D Engineer</h3>
         <p class="entry__org">Eyebot</p>
         <ul>
-          <li>Built the kiosk's first <b>binocular lensometer</b> from scratch in <b>Python</b>, including lens detection and <b>progressive-lens detection</b>, to measure SPH, CYL, AXIS and ADD.</li>
+          <li>Built the kiosk's first <b>binocular lensometer</b> (glasses prescription reader) from scratch in <b>Python</b> and <b>OpenCV</b>, including the <b>lens-border detection</b> and <b>progressive-lens detection</b> algorithms.</li>
           <li>Developed the <b>calibration rig</b> software for the eye- and lens-scanning hardware and a <b>repeatability-testing framework</b> used to validate both; led data collection for a 2025 clinical study.</li>
         </ul>
       </div>
@@ -227,7 +227,8 @@
           <div class="spec__row"><dt>Now</dt><dd>Senior R&amp;D Engineer, Eyebot <span>— Boston, MA</span></dd></div>
           <div class="spec__row"><dt>Education</dt><dd>MS Mechatronics &amp; Robotics, NYU <span>— GPA 3.97, 2023</span><br>BE (Hons) Mechatronics, Auckland <span>— First Class Honours, 2020</span></dd></div>
           <div class="spec__row"><dt>Languages</dt><dd>Python, C, C++, Swift, JavaScript</dd></div>
-          <div class="spec__row"><dt>Vision &amp; ML</dt><dd>OpenCV, PyTorch, TensorFlow, scikit-learn <span>— segmentation, stereo depth, camera calibration</span></dd></div>
+          <div class="spec__row"><dt>Vision</dt><dd>OpenCV <span>— segmentation, feature detection, tracking, stereo depth, camera calibration, homography</span></dd></div>
+          <div class="spec__row"><dt>ML</dt><dd>PyTorch, TensorFlow, scikit-learn <span>— neural networks, transformers, regression, statistical analysis</span></dd></div>
           <div class="spec__row"><dt>Hardware</dt><dd>NVIDIA Jetson, Raspberry Pi, Luxonis OAK-D, STM32 <span>— RS-485 / I²C / UART, PCB design (Altium)</span></dd></div>
           <div class="spec__row"><dt>Tools</dt><dd>Google Cloud, GitHub Actions, pytest, Linux, ROS, Git, SolidWorks</dd></div>
         </dl>
