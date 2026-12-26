@@ -70,10 +70,10 @@ Two kinds of image in the project folders are derived, not original:
 
 The full-frame-rate originals and the script that re-encoded them were removed
 once the derived files were final. The last commit containing them is
-`8700822`; recover one with:
+`21709cb`; recover one with:
 
 ```bash
-git show 8700822:augmented-cube/images/augment.gif > augment.gif
+git show 21709cb:augmented-cube/images/augment.gif > augment.gif
 ```
 
 ## Local preview
